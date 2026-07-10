@@ -13,33 +13,15 @@ export const Counter: React.FC = () => {
                                 <div style={{ WebkitTransform: "translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)", MozTransform: "translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)", msTransform: "translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)", transform: "translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" }}
                                     className="w-layout-vflex rt-counter-train">
                                     <div className="rt-text-style-h3 rt-text-color-white">0</div>
-                                    <div className="rt-text-style-h3 rt-text-color-white">1</div>
+                                    <div className="rt-text-style-h3 rt-text-color-white">2</div>
                                 </div>
                                 <div style={{ WebkitTransform: "translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)", MozTransform: "translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)", msTransform: "translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)", transform: "translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" }}
                                     className="w-layout-vflex rt-counter-train">
-                                    <div className="rt-text-style-h3 rt-text-color-white">2</div>
                                     <div className="rt-text-style-h3 rt-text-color-white">1</div>
+                                    <div className="rt-text-style-h3 rt-text-color-white">2</div>
                                 </div>
                             </div>
-                            <div className="w-layout-vflex rt-counter-train-wrap">
-                                <div style={{ WebkitTransform: "translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)", MozTransform: "translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)", msTransform: "translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)", transform: "translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" }}
-                                    className="w-layout-vflex rt-counter-train">
-                                    <div className="rt-text-style-h3 rt-text-color-white">0</div>
-                                    <div className="rt-text-style-h3 rt-text-color-white">1</div>
-                                    <div className="rt-text-style-h3 rt-text-color-white">2</div>
-                                    <div className="rt-text-style-h3 rt-text-color-white">5</div>
-                                    <div className="rt-text-style-h3 rt-text-color-white">6</div>
-                                </div>
-                                <div style={{ WebkitTransform: "translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)", MozTransform: "translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)", msTransform: "translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)", transform: "translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" }}
-                                    className="w-layout-vflex rt-counter-train">
-                                    <div className="rt-text-style-h3 rt-text-color-white">7</div>
-                                    <div className="rt-text-style-h3 rt-text-color-white">1</div>
-                                    <div className="rt-text-style-h3 rt-text-color-white">2</div>
-                                    <div className="rt-text-style-h3 rt-text-color-white">3</div>
-                                    <div className="rt-text-style-h3 rt-text-color-white">4</div>
-                                </div>
-                            </div>
-                            <div className="rt-text-style-h3 rt-text-color-white">K</div>
+                            <div className="rt-text-style-h3 rt-text-color-white">k</div>
                             <div className="rt-text-style-h3 rt-text-color-white rt-h3-margin-top">+</div>
                         </div>
                         <div className="rt-text-color-white">Successful projects completed</div>
@@ -51,29 +33,17 @@ export const Counter: React.FC = () => {
                                     className="w-layout-vflex rt-counter-train">
                                     <div className="rt-text-style-h3 rt-text-color-white">0</div>
                                     <div className="rt-text-style-h3 rt-text-color-white">1</div>
-                                </div>
-                                <div style={{ WebkitTransform: "translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)", MozTransform: "translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)", msTransform: "translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)", transform: "translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" }}
-                                    className="w-layout-vflex rt-counter-train">
-                                    <div className="rt-text-style-h3 rt-text-color-white">2</div>
-                                    <div className="rt-text-style-h3 rt-text-color-white">1</div>
-                                </div>
-                            </div>
-                            <div className="w-layout-vflex rt-counter-train-wrap">
-                                <div style={{ WebkitTransform: "translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)", MozTransform: "translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)", msTransform: "translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)", transform: "translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" }}
-                                    className="w-layout-vflex rt-counter-train">
-                                    <div className="rt-text-style-h3 rt-text-color-white">0</div>
-                                    <div className="rt-text-style-h3 rt-text-color-white">1</div>
-                                    <div className="rt-text-style-h3 rt-text-color-white">2</div>
-                                    <div className="rt-text-style-h3 rt-text-color-white">6</div>
-                                    <div className="rt-text-style-h3 rt-text-color-white">7</div>
-                                </div>
-                                <div style={{ WebkitTransform: "translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)", MozTransform: "translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)", msTransform: "translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)", transform: "translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" }}
-                                    className="w-layout-vflex rt-counter-train">
-                                    <div className="rt-text-style-h3 rt-text-color-white">8</div>
-                                    <div className="rt-text-style-h3 rt-text-color-white">1</div>
                                     <div className="rt-text-style-h3 rt-text-color-white">2</div>
                                     <div className="rt-text-style-h3 rt-text-color-white">3</div>
                                     <div className="rt-text-style-h3 rt-text-color-white">4</div>
+                                </div>
+                                <div style={{ WebkitTransform: "translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)", MozTransform: "translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)", msTransform: "translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)", transform: "translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" }}
+                                    className="w-layout-vflex rt-counter-train">
+                                    <div className="rt-text-style-h3 rt-text-color-white">5</div>
+                                    <div className="rt-text-style-h3 rt-text-color-white">6</div>
+                                    <div className="rt-text-style-h3 rt-text-color-white">7</div>
+                                    <div className="rt-text-style-h3 rt-text-color-white">8</div>
+                                    <div className="rt-text-style-h3 rt-text-color-white">9</div>
                                 </div>
                             </div>
                             <div className="rt-text-style-h3 rt-text-color-white rt-h3-margin-top">+</div>
@@ -100,7 +70,7 @@ export const Counter: React.FC = () => {
                                     <div className="rt-text-style-h3 rt-text-color-white">4</div>
                                 </div>
                             </div>
-                            <div className="rt-text-style-h3 rt-text-color-white">K</div>
+                            <div className="rt-text-style-h3 rt-text-color-white">k</div>
                             <div className="rt-text-style-h3 rt-text-color-white rt-h3-margin-top">+</div>
                         </div>
                         <div className="rt-text-color-white">In client revenue growth</div>
@@ -126,11 +96,11 @@ export const Counter: React.FC = () => {
                                     <div className="rt-text-style-h3 rt-text-color-white">1</div>
                                     <div className="rt-text-style-h3 rt-text-color-white">2</div>
                                     <div className="rt-text-style-h3 rt-text-color-white">7</div>
-                                    <div className="rt-text-style-h3 rt-text-color-white">8</div>
+                                    <div className="rt-text-style-h3 rt-text-color-white">9</div>
                                 </div>
                                 <div style={{ WebkitTransform: "translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)", MozTransform: "translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)", msTransform: "translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)", transform: "translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)" }}
                                     className="w-layout-vflex rt-counter-train">
-                                    <div className="rt-text-style-h3 rt-text-color-white">8</div>
+                                    <div className="rt-text-style-h3 rt-text-color-white">9</div>
                                     <div className="rt-text-style-h3 rt-text-color-white">1</div>
                                     <div className="rt-text-style-h3 rt-text-color-white">2</div>
                                     <div className="rt-text-style-h3 rt-text-color-white">3</div>

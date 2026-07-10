@@ -45,11 +45,11 @@ export const ServiceV3: React.FC = () => {
                             </div>
                             <div className="w-layout-vflex">
                                 <div className="rt-tab-display-none">
-                                    <div data-w-id="a6ac7eb7-0824-6241-9805-55c57a824bef" className="rt-text-style-h5 rt-text-color-white rt-service-mini-text-1">Web design and development</div>
+                                    <div data-w-id="a6ac7eb7-0824-6241-9805-55c57a824bef" className="rt-text-style-h5 rt-text-color-white rt-service-mini-text-1">Digital Platforms &amp; Engineering</div>
                                 </div>
                                 <div data-w-id="fa2c67fa-0f72-75d6-4b77-75613902bb6d" className="w-layout-vflex rt-service-v3-right-content rt-content-1">
-                                    <div className="rt-text-style-h3 rt-text-color-white rt-gap-small">Web design and development</div>
-                                    <p className="rt-gap-off rt-text-color-white">We are a modern creative agency dedicated to helping businesses build stronger brands, smarter strategies, and impactful digital experiences.</p>
+                                    <div className="rt-text-style-h3 rt-text-color-white rt-gap-small">Digital Platforms &amp; Engineering</div>
+                                    <p className="rt-gap-off rt-text-color-white">We engineer lightning-fast, highly secure web platforms featuring world-class UI/UX design. Our bespoke digital solutions are built to scale, driving exceptional engagement and maximizing conversion rates.</p>
                                 </div>
                             </div>
                         </div>
@@ -76,11 +76,11 @@ export const ServiceV3: React.FC = () => {
                             </div>
                             <div className="w-layout-vflex">
                                 <div className="rt-tab-display-none">
-                                    <div data-w-id="56bbf306-c638-57e8-194f-aedcea75c6cd" className="rt-text-style-h5 rt-text-color-white rt-service-mini-text-2">Brand strategy and identity</div>
+                                    <div data-w-id="56bbf306-c638-57e8-194f-aedcea75c6cd" className="rt-text-style-h5 rt-text-color-white rt-service-mini-text-2">Strategic Brand Identity</div>
                                 </div>
                                 <div data-w-id="56bbf306-c638-57e8-194f-aedcea75c6cf" className="w-layout-vflex rt-service-v3-right-content rt-content-2">
-                                    <div className="rt-text-style-h3 rt-text-color-white rt-gap-small">Brand strategy and identity</div>
-                                    <p className="rt-gap-off rt-text-color-white">We are a modern creative agency dedicated to helping businesses build stronger brands, smarter strategies, and impactful digital experiences.</p>
+                                    <div className="rt-text-style-h3 rt-text-color-white rt-gap-small">Strategic Brand Identity</div>
+                                    <p className="rt-gap-off rt-text-color-white">We forge distinctive, timeless brand identities grounded in rigorous market strategy. By defining your unique narrative, we position your brand to command authority and deep loyalty in a crowded marketplace.</p>
                                 </div>
                             </div>
                         </div>
@@ -108,11 +108,11 @@ export const ServiceV3: React.FC = () => {
                             </div>
                             <div className="w-layout-vflex">
                                 <div className="rt-tab-display-none">
-                                    <div data-w-id="e0e31991-7b3a-2ef1-1591-1335d0ad2948" className="rt-text-style-h5 rt-text-color-white rt-service-mini-text-3">Product design and prototyping</div>
+                                    <div data-w-id="e0e31991-7b3a-2ef1-1591-1335d0ad2948" className="rt-text-style-h5 rt-text-color-white rt-service-mini-text-3">Innovative Product Design</div>
                                 </div>
                                 <div data-w-id="e0e31991-7b3a-2ef1-1591-1335d0ad294a" className="w-layout-vflex rt-service-v3-right-content rt-content-3">
-                                    <div className="rt-text-style-h3 rt-text-color-white rt-gap-small">Product design and prototyping</div>
-                                    <p className="rt-gap-off rt-text-color-white">We are a modern creative agency dedicated to helping businesses build stronger brands, smarter strategies, and impactful digital experiences.</p>
+                                    <div className="rt-text-style-h3 rt-text-color-white rt-gap-small">Innovative Product Design</div>
+                                    <p className="rt-gap-off rt-text-color-white">Transforming complex challenges into intuitive user experiences. We leverage rapid prototyping and rigorous user testing to craft innovative digital products that look beautiful and function flawlessly.</p>
                                 </div>
                             </div>
                         </div>
@@ -140,11 +140,11 @@ export const ServiceV3: React.FC = () => {
                             </div>
                             <div className="w-layout-vflex">
                                 <div className="rt-tab-display-none">
-                                    <div data-w-id="cf1c63da-cefa-60ed-250c-b2f776cab02f" className="rt-text-style-h5 rt-text-color-white rt-service-mini-text-4">Analytics tracking and reporting</div>
+                                    <div data-w-id="cf1c63da-cefa-60ed-250c-b2f776cab02f" className="rt-text-style-h5 rt-text-color-white rt-service-mini-text-4">Advanced Analytics &amp; Intelligence</div>
                                 </div>
                                 <div data-w-id="cf1c63da-cefa-60ed-250c-b2f776cab031" className="w-layout-vflex rt-service-v3-right-content rt-content-4">
-                                    <div className="rt-text-style-h3 rt-text-color-white rt-gap-small">Analytics tracking and reporting</div>
-                                    <p className="rt-gap-off rt-text-color-white">We are a modern creative agency dedicated to helping businesses build stronger brands, smarter strategies, and impactful digital experiences.</p>
+                                    <div className="rt-text-style-h3 rt-text-color-white rt-gap-small">Advanced Analytics &amp; Intelligence</div>
+                                    <p className="rt-gap-off rt-text-color-white">Empower your decision-making with cutting-edge data architecture. We implement comprehensive tracking frameworks that translate complex metrics into clear, actionable intelligence for sustained growth.</p>
                                 </div>
                             </div>
                         </div>

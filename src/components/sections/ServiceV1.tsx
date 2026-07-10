@@ -21,10 +21,10 @@ export const ServiceV1: React.FC<ServiceV1Props> = ({ showPortfolio = true }) =>
                             </div>
                         </div>
                         <div className="rt-gap-large rt-overflow-hidden">
-                            <h2 data-w-id="a22b9608-236f-f56c-e495-04a9ede97108" className="rt-gap-off"><span className="rt-text-color-gray">Innovative digital services</span> that elevate your brand presence</h2>
+                            <h2 data-w-id="a22b9608-236f-f56c-e495-04a9ede97108" className="rt-gap-off"><span className="rt-text-color-gray">Bespoke digital services</span> that redefine your brand presence</h2>
                         </div>
                         <div className="rt-service-v1-description rt-overflow-hidden">
-                            <p data-w-id="a22b9608-236f-f56c-e495-04a9ede9710b" className="rt-gap-off">We are a modern creative agency dedicated to helping businesses build stronger brands, smarter strategies, and <span className="rt-text-color-charcoal-black">impactful digital experiences.</span></p>
+                            <p data-w-id="a22b9608-236f-f56c-e495-04a9ede9710b" className="rt-gap-off">Partner with an elite digital agency focused on driving transformative growth. We blend visionary design with cutting-edge technology to architect powerful brand experiences that <span className="rt-text-color-charcoal-black">dominate the modern market.</span></p>
                         </div>
                         <div className="rt-overflow-hidden">
                             <div data-w-id="dc9d7e9f-6233-ea43-e48f-1cb950cb2584" className="rt-button-outer-wrapper rt-desktop-full-width">
@@ -41,36 +41,36 @@ export const ServiceV1: React.FC<ServiceV1Props> = ({ showPortfolio = true }) =>
                                 <div id="w-node-a22b9608-236f-f56c-e495-04a9ede97116-ede970f6" className="w-layout-vflex rt-home-service-box-card-wrapper rt-mobile-text-center">
                                     <div className="w-layout-hflex rt-home-service-box-icon">
                                         <div className="rt-service-v1-icon-wrapper"><img src="/site-assets/69327665999ee2b53d9b4b3d_Vector%201068.svg" loading="lazy" alt="" /></div>
-                                        <div className="rt-text-style-h5">Content production</div>
+                                        <div className="rt-text-style-h5">Immersive content production</div>
                                     </div>
-                                    <p>We are a modern creative agency dedicated to helping businesses build stronger brands, smarter strategies, and impactful digital experiences.</p>
+                                    <p>Crafting visually stunning, narrative-driven content designed to captivate your core audience and elevate your brand's authoritative voice.</p>
                                 </div>
                             </div>
                             <div data-w-id="767e8184-10ad-a1bb-b052-471b11b7405a" className="rt-service-v1-card w-variant-77c9cdd7-e981-1a47-ff5f-4ec4adf77b2b rt-radius-small rt-service-v1-card-background-color">
                                 <div id="w-node-_767e8184-10ad-a1bb-b052-471b11b7405b-ede970f6" className="w-layout-vflex rt-home-service-box-card-wrapper rt-mobile-text-center">
                                     <div className="w-layout-hflex rt-home-service-box-icon">
                                         <div className="rt-service-v1-icon-wrapper"><img src="/site-assets/6932766516f1f08642e39bb3_Vector%201069.svg" loading="lazy" alt="" /></div>
-                                        <div className="rt-text-style-h5">Media marketing</div>
+                                        <div className="rt-text-style-h5">Strategic media marketing</div>
                                     </div>
-                                    <p>We are a modern creative agency dedicated to helping businesses build stronger brands, smarter strategies, and impactful digital experiences.</p>
+                                    <p>Executing data-backed, highly targeted media campaigns that maximize ROI and ensure your message reaches the most valuable demographics.</p>
                                 </div>
                             </div>
                             <div id="w-node-_9364a92a-61d5-62da-211a-6a04c4bf587d-ede970f6" data-w-id="9364a92a-61d5-62da-211a-6a04c4bf587d" className="rt-service-v1-card w-variant-77c9cdd7-e981-1a47-ff5f-4ec4adf77b2b rt-radius-small rt-service-v1-card-background-color">
                                 <div id="w-node-_9364a92a-61d5-62da-211a-6a04c4bf587e-ede970f6" className="w-layout-vflex rt-home-service-box-card-wrapper rt-mobile-text-center">
                                     <div className="w-layout-hflex rt-home-service-box-icon">
                                         <div className="rt-service-v1-icon-wrapper"><img src="/site-assets/693276657f81bae6e2590501_Vector%201070.svg" loading="lazy" alt="" /></div>
-                                        <div className="rt-text-style-h5">Marketing strategy</div>
+                                        <div className="rt-text-style-h5">Visionary marketing strategy</div>
                                     </div>
-                                    <p>We are a modern creative agency dedicated to helping businesses build stronger brands, smarter strategies, and impactful digital experiences.</p>
+                                    <p>Architecting comprehensive, innovative growth strategies tailored to outpace competitors and secure long-term market leadership.</p>
                                 </div>
                             </div>
                             <div data-w-id="edef60fe-712a-637f-9119-2ff2b8caded6" className="rt-service-v1-card w-variant-77c9cdd7-e981-1a47-ff5f-4ec4adf77b2b rt-radius-small">
                                 <div id="w-node-edef60fe-712a-637f-9119-2ff2b8caded7-ede970f6" className="w-layout-vflex rt-home-service-box-card-wrapper rt-mobile-text-center">
                                     <div className="w-layout-hflex rt-home-service-box-icon">
                                         <div className="rt-service-v1-icon-wrapper"><img src="/site-assets/69327665bcb050f8372e1a37_Vector%201071.svg" loading="lazy" alt="" /></div>
-                                        <div className="rt-text-style-h5">Brand identity</div>
+                                        <div className="rt-text-style-h5">Iconic brand identity</div>
                                     </div>
-                                    <p>We are a modern creative agency dedicated to helping businesses build stronger brands, smarter strategies, and impactful digital experiences.</p>
+                                    <p>Forging distinct, timeless visual identities and cohesive design systems that resonate deeply and leave an indelible mark on your industry.</p>
                                 </div>
                             </div>
                         </div>
@@ -109,10 +109,10 @@ export const ServiceV1: React.FC<ServiceV1Props> = ({ showPortfolio = true }) =>
                                                     </div>
                                                 </div>
                                                 <a data-w-id="1619b660-a99a-7487-d761-147cc5645c39" href="/project/layout-studio" className="rt-overflow-hidden w-inline-block">
-                                                    <h3 className="rt-text-color-medium-gray rt-gap-off">Layout studio</h3>
+                                                    <h3 className="rt-text-color-medium-gray rt-gap-off">Layout Studio</h3>
                                                 </a>
                                                 <div data-w-id="1619b660-a99a-7487-d761-147cc5645c3b" style={{ opacity: "0" }} className="rt-home-project-paragraph rt-overflow-hidden">
-                                                    <p className="rt-gap-off rt-text-color-medium-gray">Scalable creative layouts crafted to reduce costs while maintaining strong visual impact.</p>
+                                                    <p className="rt-gap-off rt-text-color-medium-gray">Engineered a scalable, modular design architecture that optimized operational efficiency without compromising elite visual standards.</p>
                                                 </div>
                                                 <div data-w-id="1619b660-a99a-7487-d761-147cc5645c3d" style={{ opacity: "0" }} className="rt-home-project-list">
                                                     <div>
@@ -217,10 +217,10 @@ export const ServiceV1: React.FC<ServiceV1Props> = ({ showPortfolio = true }) =>
                                                     </div>
                                                 </div>
                                                 <a href="/project/brand-revival" className="rt-overflow-hidden w-inline-block">
-                                                    <h3 data-w-id="1619b660-a99a-7487-d761-147cc5645c99" style={{ opacity: "0" }} className="rt-text-color-medium-gray rt-gap-off">Brand revival</h3>
+                                                    <h3 data-w-id="1619b660-a99a-7487-d761-147cc5645c99" style={{ opacity: "0" }} className="rt-text-color-medium-gray rt-gap-off">Brand Revival</h3>
                                                 </a>
                                                 <div className="rt-home-project-paragraph rt-overflow-hidden">
-                                                    <p data-w-id="1619b660-a99a-7487-d761-147cc5645c9b" style={{ opacity: "0" }} className="rt-gap-off rt-text-color-medium-gray">Revamped a declining brand identity, increasing customer trust and achieving a 42% rise in engagement.</p>
+                                                    <p data-w-id="1619b660-a99a-7487-d761-147cc5645c9b" style={{ opacity: "0" }} className="rt-gap-off rt-text-color-medium-gray">Orchestrated a comprehensive brand renaissance, elevating market perception and driving a 42% surge in premium audience engagement.</p>
                                                 </div>
                                                 <div data-w-id="1619b660-a99a-7487-d761-147cc5645c9c" style={{ opacity: "0" }} className="rt-home-project-list">
                                                     <div>
@@ -299,10 +299,10 @@ export const ServiceV1: React.FC<ServiceV1Props> = ({ showPortfolio = true }) =>
                                                     </div>
                                                 </div>
                                                 <a href="/project/social-expansion" className="rt-overflow-hidden w-inline-block">
-                                                    <h3 data-w-id="1619b660-a99a-7487-d761-147cc5645cea" style={{ opacity: "0" }} className="rt-text-color-medium-gray rt-gap-off">Social expansion</h3>
+                                                    <h3 data-w-id="1619b660-a99a-7487-d761-147cc5645cea" style={{ opacity: "0" }} className="rt-text-color-medium-gray rt-gap-off">Social Expansion</h3>
                                                 </a>
                                                 <div className="rt-home-project-paragraph rt-overflow-hidden">
-                                                    <p data-w-id="1619b660-a99a-7487-d761-147cc5645cec" style={{ opacity: "0" }} className="rt-gap-off rt-text-color-medium-gray">Revamped a declining brand identity, increasing customer trust and achieving a 42% rise in engagement.</p>
+                                                    <p data-w-id="1619b660-a99a-7487-d761-147cc5645cec" style={{ opacity: "0" }} className="rt-gap-off rt-text-color-medium-gray">Spearheaded an aggressive digital acquisition strategy, architecting high-converting social campaigns that exponentially expanded market share.</p>
                                                 </div>
                                                 <div data-w-id="1619b660-a99a-7487-d761-147cc5645ced" style={{ opacity: "0" }} className="rt-home-project-list">
                                                     <div>
@@ -407,10 +407,10 @@ export const ServiceV1: React.FC<ServiceV1Props> = ({ showPortfolio = true }) =>
                                                     </div>
                                                 </div>
                                                 <a href="/project/experience-redesign" className="rt-overflow-hidden w-inline-block">
-                                                    <h3 data-w-id="1619b660-a99a-7487-d761-147cc5645d49" style={{ opacity: "0" }} className="rt-text-color-medium-gray rt-gap-off">Experience redesign</h3>
+                                                    <h3 data-w-id="1619b660-a99a-7487-d761-147cc5645d49" style={{ opacity: "0" }} className="rt-text-color-medium-gray rt-gap-off">Experience Redesign</h3>
                                                 </a>
                                                 <div className="rt-home-project-paragraph rt-overflow-hidden">
-                                                    <p data-w-id="1619b660-a99a-7487-d761-147cc5645d4b" style={{ opacity: "0" }} className="rt-gap-off rt-text-color-medium-gray">Revamped a declining brand identity, increasing customer trust and achieving a 42% rise in engagement.</p>
+                                                    <p data-w-id="1619b660-a99a-7487-d761-147cc5645d4b" style={{ opacity: "0" }} className="rt-gap-off rt-text-color-medium-gray">Transformed the digital user journey through meticulous UX/UI overhaul, resulting in seamless, world-class customer interactions and increased retention.</p>
                                                 </div>
                                                 <div data-w-id="1619b660-a99a-7487-d761-147cc5645d4c" style={{ opacity: "0" }} className="rt-home-project-list">
                                                     <div>

@@ -25,7 +25,7 @@ export const AboutHero: React.FC = () => {
                                       <div className="w-layout-hflex rt-black-star"><img src="/site-assets/692ff1b032876e40c791bf47_Star%203.svg" loading="lazy" alt="star-icon" className="rt-filter" /></div>
                                       <div className="w-layout-hflex rt-black-star"><img src="/site-assets/692ff1b032876e40c791bf47_Star%203.svg" loading="lazy" alt="star-icon" className="rt-filter" /></div>
                                   </div>
-                                  <div className="rt-text-color-black">500k+ global clients</div>
+                                  <div className="rt-text-color-black">300+ global clients</div>
                               </div>
                           </div>
                       </div>
@@ -41,10 +41,10 @@ export const AboutHero: React.FC = () => {
                           </div>
                       </div>
                       <div className="rt-overflow-hidden">
-                          <h2 data-w-id="0bc1e9f0-1cba-9592-90a6-3a073bef3352" style={{ opacity: 0 }} className="rt-gap-off rt-text-color-charcoal-black rt-gap-medium"><span className="rt-text-color-charcoal-black">How we transform </span>concepts into successful outcomes</h2>
+                          <h2 data-w-id="0bc1e9f0-1cba-9592-90a6-3a073bef3352" style={{ opacity: 0 }} className="rt-gap-off rt-text-color-charcoal-black rt-gap-medium"><span className="rt-text-color-charcoal-black">How We Turn</span>Vision Into Results</h2>
                       </div>
                       <div className="rt-about-hero-paragraph rt-overflow-hidden">
-                          <p data-w-id="8145d00b-6dcd-6bd3-7862-f5ce99134809" style={{ opacity: 0 }} className="rt-gap-off rt-text-color-slate-gray">We are a modern creative agency dedicated to helping businesses build stronger brands, smarter strategies, and <span className="rt-text-color-charcoal-black">impactful digital experiences. </span></p>
+                          <p data-w-id="8145d00b-6dcd-6bd3-7862-f5ce99134809" style={{ opacity: 0 }} className="rt-gap-off rt-text-color-slate-gray">We are a forward-thinking consulting and technology partner helping businesses build stronger brands, smarter strategies, and impactful digital experiences.creative agency dedicated to helping businesses build stronger brands, smarter strategies, and <span className="rt-text-color-charcoal-black">impactful digital experiences. </span></p>
                       </div>
                   </div>
               </div>

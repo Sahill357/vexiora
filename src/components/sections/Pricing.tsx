@@ -19,7 +19,7 @@ export const Pricing: React.FC = () => {
                                 </div>
                             </div>
                             <div data-w-id="67447547-0b7e-15f0-16ad-2b7bb09cd70f"  className="rt-pricing-main-block-title">
-                                <div className="rt-big-text-v2">Flexible <span className="rt-text-color-slate-gray">pricing</span></div>
+                                <div className="rt-big-text-v2">Tailored <span className="rt-text-color-slate-gray">investment</span></div>
                             </div>
                         </div>
                         <div id="w-node-_3b9a04bf-2987-2ab2-49fc-4896cdc40c15-fc6c613c" className="rt-pricing-box-block">
@@ -666,10 +666,10 @@ export const Pricing: React.FC = () => {
                             </div>
                         </div>
                         <div className="rt-overflow-hidden rt-gap-large">
-                            <h2 data-w-id="3f072a34-a1ba-39e3-ff1f-21ba7144f6ce" className="rt-gap-off"><span className="rt-text-color-gray">Answers that help you </span>move forward with confidence</h2>
+                            <h2 data-w-id="3f072a34-a1ba-39e3-ff1f-21ba7144f6ce" className="rt-gap-off"><span className="rt-text-color-gray">Insights to empower </span>your strategic decisions with absolute clarity</h2>
                         </div>
                         <div className="rt-overflow-hidden rt-gap-xl">
-                            <p data-w-id="3f072a34-a1ba-39e3-ff1f-21ba7144f6d1" className="rt-gap-off">Your brand deserves powerful design that delivers measurable results.</p>
+                            <p data-w-id="3f072a34-a1ba-39e3-ff1f-21ba7144f6d1" className="rt-gap-off">Your brand demands uncompromising excellence and digital solutions that guarantee market leadership.</p>
                         </div>
                         <div data-w-id="d12d3651-1be0-64ac-b401-b3810337009c" className="w-layout-vflex rt-button-outer-wrapper rt-desktop-full-width">
                             <a data-wf--rt-button--variant="base" data-w-id="67565007-139a-31de-ca74-436e46a24075" href="/contact" className="rt-button-main-wrap rt-radius-large rt-overflow-hidden w-inline-block">

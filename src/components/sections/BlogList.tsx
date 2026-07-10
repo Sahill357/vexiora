@@ -1,4 +1,4 @@
-﻿import React from 'react';
+import React from 'react';
 
 export const BlogList: React.FC = () => {
   return (
@@ -23,10 +23,10 @@ export const BlogList: React.FC = () => {
                   <h3 big-text-reveal="1" data-w-id="b304a933-3d9b-55f0-f94b-8038207c1125" className="rt-gap-off rt-text-color-slate-gray rt-gap-tiny">Updated</h3>
                 </div>
                 <div className="rt-overflow-hidden">
-                  <div big-text-reveal="1" data-w-id="0c1a92e0-0acb-09b8-8a23-33fef83d8870" style={{opacity: "0"}} className="rt-big-text-v2 rt-blog-heading-text rt-gap-medium">Fresh ideas</div>
+                  <div big-text-reveal="1" data-w-id="0c1a92e0-0acb-09b8-8a23-33fef83d8870" style={{opacity: "0"}} className="rt-big-text-v2 rt-blog-heading-text rt-gap-medium">Avant-garde insights</div>
                 </div>
                 <div className="rt-blog-text-paragraph rt-overflow-hidden">
-                  <p data-w-id="48ca6f53-b367-80df-4a83-d5752a5d7c02" style={{opacity: "0"}} className="rt-gap-off">We deliver innovative results-driven projects across digital, branding, and marketing. <span className="rt-text-color-black">Explore client success stories that demonstrate measurable impact, thoughtful design and seamless execution.</span></p>
+                  <p data-w-id="48ca6f53-b367-80df-4a83-d5752a5d7c02" style={{opacity: "0"}} className="rt-gap-off">We engineer transformative, high-performance initiatives spanning advanced digital ecosystems and premium branding. <span className="rt-text-color-black">Delve into executive case studies that showcase unparalleled market impact, visionary design architecture, and flawless execution.</span></p>
                 </div>
               </div>
             </div>

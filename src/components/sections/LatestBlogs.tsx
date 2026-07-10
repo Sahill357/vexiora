@@ -16,7 +16,7 @@ export const LatestBlogs: React.FC = () => {
                                 <div className="rt-sub-text">Blog and resources</div>
                             </div>
                         </div>
-                        <h2 heading-two-text="1" data-w-id="69e1c49b-b574-8687-6d30-4a8c67f3f976" className="rt-gap-off">Fresh ideas of creativity</h2>
+                        <h2 heading-two-text="1" data-w-id="69e1c49b-b574-8687-6d30-4a8c67f3f976" className="rt-gap-off">Avant-garde insights & strategic foresight</h2>
                     </div>
                     <div className="rt-home-article-wrapper">
                         <div className="w-dyn-list">

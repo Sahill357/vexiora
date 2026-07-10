@@ -9,8 +9,9 @@ export const Hero: React.FC = () => {
                     sizes="(max-width: 3840px) 100vw, 3840px" alt="home-hero-image" srcSet="/site-assets/698ac35a9d42219079eb7299_Home%20hero%20image%20(1)-p-500.webp 500w, /site-assets/698ac35a9d42219079eb7299_Home%20hero%20image%20(1)-p-800.webp 800w, /site-assets/698ac35a9d42219079eb7299_Home%20hero%20image%20(1)-p-1080.webp 1080w, /site-assets/698ac35a9d42219079eb7299_Home%20hero%20image%20(1)-p-1600.webp 1600w, /site-assets/698ac35a9d42219079eb7299_Home%20hero%20image%20(1)-p-2000.webp 2000w, /site-assets/698ac35a9d42219079eb7299_Home%20hero%20image%20(1)-p-2600.webp 2600w, /site-assets/698ac35a9d42219079eb7299_Home%20hero%20image%20(1)-p-3200.webp 3200w, /site-assets/698ac35a9d42219079eb7299_Home%20hero%20image%20(1).webp 3840w"
                     className="rt-hero-image" />
                 <div className="w-layout-vflex rt-home-hero-text-wrap">
-                    <div aria-hidden="true" {...{ desc: "1" }} className="rt-text-style-h3 rt-text-color-white rt-align-right rt-responsive-text-align-left">Smart creative solutions that </div>
-                    <h1 big-text-reveal="1" data-w-id="d43c72c0-4aba-777c-19e8-07d8eb3f5abe" className="rt-gap-off rt-text-color-white rt-text-transform">Bold creative minds</h1>
+                    <div aria-hidden="true" {...{ desc: "1" }} className="rt-text-style-h3 rt-text-color-white rt-align-right rt-responsive-text-align-left">Bold strategies that
+</div>
+                    <h1 big-text-reveal="1" data-w-id="d43c72c0-4aba-777c-19e8-07d8eb3f5abe" className="rt-gap-off rt-text-color-white rt-text-transform">Create lasting value</h1>
                     <div className="w-layout-hflex rt-home-hero-tags rt-desktop-full-width rt-tab-display-none">
                         <div data-w-id="cf6bcc4d-b6a3-b4c6-2f2a-c0f40a80b46b" style={{ opacity: "0" }} className="rt-sub-text rt-text-color-medium-gray">01 - Branding</div>
                         <div data-w-id="4276239b-5ad8-e9dc-9b7d-eac66658ff5b" style={{ opacity: "0" }} className="rt-sub-text rt-text-color-medium-gray">02 - Design</div>
@@ -20,7 +21,7 @@ export const Hero: React.FC = () => {
                 </div>
                 <div className="w-layout-hflex rt-home-hero-bottom-wrapper">
                     <div className="rt-overflow-hidden">
-                        <div data-w-id="78caa8a7-8902-0b51-1724-f0c281424725" style={{ opacity: "0" }} className="rt-text-style-h5 rt-text-color-white rt-hero-text-width">We help businesses unlock potential with strategy, innovation, and expert advisory for measurable growth outcomes.</div>
+                        <div data-w-id="78caa8a7-8902-0b51-1724-f0c281424725" style={{ opacity: "0" }} className="rt-text-style-h5 rt-text-color-white rt-hero-text-width">We empower businesses through strategic innovation, expert consulting, and measurable outcomes that inspire lasting success.</div>
                     </div>
                     <div className="rt-overflow-hidden rt-mobile-display-none">
                         <div data-w-id="6213154a-5e23-cc5d-232e-713c10f6bc5e" style={{ opacity: "0" }} className="w-layout-hflex rt-home-hero-content-clients">
@@ -37,7 +38,7 @@ export const Hero: React.FC = () => {
                                     <div className="w-layout-hflex rt-black-star"><img src="/site-assets/692ff1b032876e40c791bf47_Star%203.svg" loading="lazy" alt="star-icon" /></div>
                                     <div className="w-layout-hflex rt-black-star"><img src="/site-assets/692ff1b032876e40c791bf47_Star%203.svg" loading="lazy" alt="star-icon" /></div>
                                 </div>
-                                <div className="rt-text-color-white">500k+ global clients</div>
+                                <div className="rt-text-color-white">300+ global clients</div>
                             </div>
                         </div>
                     </div>
