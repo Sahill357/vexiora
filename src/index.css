@@ -40,3 +40,6 @@ body,
 
 @media (min-width: 992px) { .desktop-nowrap { white-space: nowrap !important; } }
 
+
+@media (max-width: 991px) { .rt-hero-image, .rt-cover-image { opacity: 1 !important; visibility: visible !important; transform: none !important; } .rt-animation-color-bg { display: none !important; } }
+

@@ -5,7 +5,7 @@ const cdnBase = '/site-assets';
 const featuredMembers = [
   { role: 'Software Engineer', name: 'Sahil Husen', boxClass: 'rt-first-wrapper', imgClass: 'rt-image-v2', imgUrl: '/user_custom_portrait_slim.png', customStyle: {}, wId: '341d92c2-3d31-69eb-4359-63cfa73db1ec', triggerId: 'a0bcc495-bc4d-a23e-4099-50ec7ebb1702', parallaxId: 'a0bcc495-bc4d-a23e-4099-50ec7ebb1703', hoverLineId: '67d5ea7f-e78b-7431-bd01-aecc219a4d3f' },
   { role: 'DevOps Engineer', name: 'Amer Nasir', boxClass: 'rt-middle-wrapper', imgClass: 'rt-image-v3', imgUrl: '/file_00000000562471fdb74ea46c8186649b.png', customStyle: { filter: 'grayscale(100%)' }, wId: 'b40f4f9c-ed7d-9755-cc70-c1874159320c', triggerId: 'b40f4f9c-ed7d-9755-cc70-c1874159320f', parallaxId: 'b40f4f9c-ed7d-9755-cc70-c18741593210', hoverLineId: 'b40f4f9c-ed7d-9755-cc70-c18741593218' },
-  { role: 'UI/UX Designer', name: 'Janice Kertzmann', boxClass: 'rt-last-wrapper', imgClass: 'rt-image-v4', imgUrl: '', customStyle: { filter: 'grayscale(100%) contrast(1.5) brightness(1.2)' }, wId: 'ef452234-46fe-0d9a-965c-218c1d414dc3', triggerId: 'ef452234-46fe-0d9a-965c-218c1d414dc6', parallaxId: 'ef452234-46fe-0d9a-965c-218c1d414dc7', hoverLineId: 'ef452234-46fe-0d9a-965c-218c1d414dcf' },
+  { role: 'UI/UX Designer', name: 'Janice Kertzmann', boxClass: 'rt-last-wrapper', imgClass: 'rt-image-v4', imgUrl: '/site-assets/69818c038d24aebf20996594_team-member-image-three.webp', customStyle: {}, wId: 'ef452234-46fe-0d9a-965c-218c1d414dc3', triggerId: 'ef452234-46fe-0d9a-965c-218c1d414dc6', parallaxId: 'ef452234-46fe-0d9a-965c-218c1d414dc7', hoverLineId: 'ef452234-46fe-0d9a-965c-218c1d414dcf' },
 ];
 
 const otherMembers = [
