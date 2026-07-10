@@ -51,8 +51,35 @@ body,
   .rt-animation-color-bg { 
     display: none !important; 
   }
+  .rt-marque {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    overflow: hidden !important;
+  }
   .rt-marque-train { 
     visibility: visible !important; 
     opacity: 1 !important; 
+    display: flex !important;
+    flex-shrink: 0 !important;
+    animation: scroll-marquee 15s linear infinite !important;
   } 
+  .rt-counter-col-1 {
+    opacity: 1 !important;
+    transform: none !important;
+  }
+}
+
+@keyframes scroll-marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-100%);
+  }
+}
+
+.rt-team-member-profile img {
+  width: 130px;
+  height: 130px;
+  object-fit: cover;
 }
