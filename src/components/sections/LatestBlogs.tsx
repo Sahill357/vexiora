@@ -22,7 +22,7 @@ export const LatestBlogs: React.FC = () => {
                         <div className="w-dyn-list">
                             <div role="list" className="rt-home-article-grid w-dyn-items">
                                 <div role="listitem" className="rt-blog-item-wrapper w-dyn-item">
-                                    <a aria-label="blog link" href="/blog-post/minimal-design-principles-every-creative-should-know" className="rt-home-article-card-wrapper w-inline-block">
+                                    <a aria-label="blog link" href="#" className="rt-home-article-card-wrapper w-inline-block">
                                         <div className="rt-home-article-card rt-mobile-text-center">
                                             <div className="rt-content-grid-box rt-desktop-full-width rt-image-v6">
                                                 <div className="rt-while-scrolling-effect">
@@ -50,7 +50,7 @@ export const LatestBlogs: React.FC = () => {
                                     </a>
                                 </div>
                                 <div role="listitem" className="rt-blog-item-wrapper w-dyn-item">
-                                    <a aria-label="blog link" href="/blog-post/from-concept-to-canvas-the-creative-process-explained" className="rt-home-article-card-wrapper w-inline-block">
+                                    <a aria-label="blog link" href="#" className="rt-home-article-card-wrapper w-inline-block">
                                         <div className="rt-home-article-card rt-mobile-text-center">
                                             <div className="rt-content-grid-box rt-desktop-full-width rt-image-v6">
                                                 <div className="rt-while-scrolling-effect">
@@ -78,7 +78,7 @@ export const LatestBlogs: React.FC = () => {
                                     </a>
                                 </div>
                                 <div role="listitem" className="rt-blog-item-wrapper w-dyn-item">
-                                    <a aria-label="blog link" href="/blog-post/how-creativity-shapes-brands-in-the-digital-age" className="rt-home-article-card-wrapper w-inline-block">
+                                    <a aria-label="blog link" href="#" className="rt-home-article-card-wrapper w-inline-block">
                                         <div className="rt-home-article-card rt-mobile-text-center">
                                             <div className="rt-content-grid-box rt-desktop-full-width rt-image-v6">
                                                 <div className="rt-while-scrolling-effect">
@@ -106,7 +106,7 @@ export const LatestBlogs: React.FC = () => {
                                     </a>
                                 </div>
                                 <div role="listitem" className="rt-blog-item-wrapper w-dyn-item">
-                                    <a aria-label="blog link" href="/blog-post/designing-visual-stories-that-leave-a-lasting-impact" className="rt-home-article-card-wrapper w-inline-block">
+                                    <a aria-label="blog link" href="#" className="rt-home-article-card-wrapper w-inline-block">
                                         <div className="rt-home-article-card rt-mobile-text-center">
                                             <div className="rt-content-grid-box rt-desktop-full-width rt-image-v6">
                                                 <div className="rt-while-scrolling-effect">

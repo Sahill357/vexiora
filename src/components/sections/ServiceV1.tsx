@@ -108,7 +108,7 @@ export const ServiceV1: React.FC<ServiceV1Props> = ({ showPortfolio = true }) =>
                                                         <div className="rt-sub-text rt-text-color-white">Case studies</div>
                                                     </div>
                                                 </div>
-                                                <a data-w-id="1619b660-a99a-7487-d761-147cc5645c39" href="/project/layout-studio" className="rt-overflow-hidden w-inline-block">
+                                                <a data-w-id="1619b660-a99a-7487-d761-147cc5645c39" href="#!" onClick={(e) => e.preventDefault()} className="rt-overflow-hidden w-inline-block">
                                                     <h3 className="rt-text-color-medium-gray rt-gap-off">Layout Studio</h3>
                                                 </a>
                                                 <div data-w-id="1619b660-a99a-7487-d761-147cc5645c3b" style={{ opacity: "0" }} className="rt-home-project-paragraph rt-overflow-hidden">
@@ -158,13 +158,13 @@ export const ServiceV1: React.FC<ServiceV1Props> = ({ showPortfolio = true }) =>
                                                     <div className="rt-home-case-studies-line"></div>
                                                 </div>
                                                 <div data-w-id="1619b660-a99a-7487-d761-147cc5645c6c" style={{ opacity: "0" }} className="rt-home-service-box-button">
-                                                    <a data-wf--rt-button--variant="base" data-w-id="67565007-139a-31de-ca74-436e46a24075" href="/project/layout-studio" className="rt-button-main-wrap rt-radius-large rt-overflow-hidden w-inline-block">
+                                                    <a data-wf--rt-button--variant="base" data-w-id="67565007-139a-31de-ca74-436e46a24075" href="#!" onClick={(e) => e.preventDefault()} className="rt-button-main-wrap rt-radius-large rt-overflow-hidden w-inline-block">
                                                         <div className="rt-button-text">See how we deliver results</div>
                                                         <div className="rt-button-circle"></div>
                                                     </a>
                                                 </div>
                                             </div>
-                                            <a href="/project/layout-studio" className="rt-home-case-studies-images w-inline-block">
+                                            <a href="#!" onClick={(e) => e.preventDefault()} className="rt-home-case-studies-images w-inline-block">
                                                 <div className="rt-content-grid-box rt-desktop-full-width rt-image-v12">
                                                     <div className="rt-while-scrolling-effect">
                                                         <div data-w-id="1619b660-a99a-7487-d761-147cc5645c72" className="w-layout-hflex rt-image-animation-trigger rt-desktop-full-width rt-overflow-hidden">
@@ -193,7 +193,7 @@ export const ServiceV1: React.FC<ServiceV1Props> = ({ showPortfolio = true }) =>
                                 <div role="list" className="w-dyn-items">
                                     <div role="listitem" className="w-dyn-item">
                                         <div {...{ wrapper: "2" }} className="rt-home-project-wrapper">
-                                            <a href="/project/brand-revival" className="rt-home-case-studies-images w-inline-block">
+                                            <a href="#!" onClick={(e) => e.preventDefault()} className="rt-home-case-studies-images w-inline-block">
                                                 <div className="rt-content-grid-box rt-desktop-full-width rt-image-v12">
                                                     <div className="rt-while-scrolling-effect">
                                                         <div data-w-id="1619b660-a99a-7487-d761-147cc5645c8c" className="w-layout-hflex rt-image-animation-trigger rt-desktop-full-width rt-overflow-hidden">
@@ -216,7 +216,7 @@ export const ServiceV1: React.FC<ServiceV1Props> = ({ showPortfolio = true }) =>
                                                         <div className="rt-sub-text rt-text-color-white">Case studies</div>
                                                     </div>
                                                 </div>
-                                                <a href="/project/brand-revival" className="rt-overflow-hidden w-inline-block">
+                                                <a href="#!" onClick={(e) => e.preventDefault()} className="rt-overflow-hidden w-inline-block">
                                                     <h3 data-w-id="1619b660-a99a-7487-d761-147cc5645c99" style={{ opacity: "0" }} className="rt-text-color-medium-gray rt-gap-off">Brand Revival</h3>
                                                 </a>
                                                 <div className="rt-home-project-paragraph rt-overflow-hidden">
@@ -266,7 +266,7 @@ export const ServiceV1: React.FC<ServiceV1Props> = ({ showPortfolio = true }) =>
                                                     <div className="rt-home-case-studies-line"></div>
                                                 </div>
                                                 <div data-w-id="1619b660-a99a-7487-d761-147cc5645ccb" style={{ opacity: "0" }} className="rt-home-service-box-button">
-                                                    <a data-wf--rt-button--variant="base" data-w-id="67565007-139a-31de-ca74-436e46a24075" href="/project/brand-revival" className="rt-button-main-wrap rt-radius-large rt-overflow-hidden w-inline-block">
+                                                    <a data-wf--rt-button--variant="base" data-w-id="67565007-139a-31de-ca74-436e46a24075" href="#!" onClick={(e) => e.preventDefault()} className="rt-button-main-wrap rt-radius-large rt-overflow-hidden w-inline-block">
                                                         <div className="rt-button-text">See how we deliver results</div>
                                                         <div className="rt-button-circle"></div>
                                                     </a>
@@ -298,7 +298,7 @@ export const ServiceV1: React.FC<ServiceV1Props> = ({ showPortfolio = true }) =>
                                                         <div className="rt-sub-text rt-text-color-white">Case studies</div>
                                                     </div>
                                                 </div>
-                                                <a href="/project/social-expansion" className="rt-overflow-hidden w-inline-block">
+                                                <a href="#!" onClick={(e) => e.preventDefault()} className="rt-overflow-hidden w-inline-block">
                                                     <h3 data-w-id="1619b660-a99a-7487-d761-147cc5645cea" style={{ opacity: "0" }} className="rt-text-color-medium-gray rt-gap-off">Social Expansion</h3>
                                                 </a>
                                                 <div className="rt-home-project-paragraph rt-overflow-hidden">
@@ -348,13 +348,13 @@ export const ServiceV1: React.FC<ServiceV1Props> = ({ showPortfolio = true }) =>
                                                     <div className="rt-home-case-studies-line"></div>
                                                 </div>
                                                 <div data-w-id="1619b660-a99a-7487-d761-147cc5645d1c" style={{ opacity: "0" }} className="rt-home-service-box-button">
-                                                    <a data-wf--rt-button--variant="base" data-w-id="67565007-139a-31de-ca74-436e46a24075" href="/project/social-expansion" className="rt-button-main-wrap rt-radius-large rt-overflow-hidden w-inline-block">
+                                                    <a data-wf--rt-button--variant="base" data-w-id="67565007-139a-31de-ca74-436e46a24075" href="#!" onClick={(e) => e.preventDefault()} className="rt-button-main-wrap rt-radius-large rt-overflow-hidden w-inline-block">
                                                         <div className="rt-button-text">See how we deliver results</div>
                                                         <div className="rt-button-circle"></div>
                                                     </a>
                                                 </div>
                                             </div>
-                                            <a href="/project/social-expansion" className="rt-home-case-studies-images w-inline-block">
+                                            <a href="#!" onClick={(e) => e.preventDefault()} className="rt-home-case-studies-images w-inline-block">
                                                 <div className="rt-content-grid-box rt-desktop-full-width rt-image-v12">
                                                     <div className="rt-while-scrolling-effect">
                                                         <div data-w-id="1619b660-a99a-7487-d761-147cc5645d22" className="w-layout-hflex rt-image-animation-trigger rt-desktop-full-width rt-overflow-hidden">
@@ -383,7 +383,7 @@ export const ServiceV1: React.FC<ServiceV1Props> = ({ showPortfolio = true }) =>
                                 <div role="list" className="w-dyn-items">
                                     <div role="listitem" className="w-dyn-item">
                                         <div {...{ wrapper: "4" }} className="rt-home-project-wrapper">
-                                            <a href="/project/experience-redesign" className="rt-home-case-studies-images w-inline-block">
+                                            <a href="#!" onClick={(e) => e.preventDefault()} className="rt-home-case-studies-images w-inline-block">
                                                 <div className="rt-content-grid-box rt-desktop-full-width rt-image-v12">
                                                     <div className="rt-while-scrolling-effect">
                                                         <div data-w-id="1619b660-a99a-7487-d761-147cc5645d3c" className="w-layout-hflex rt-image-animation-trigger rt-desktop-full-width rt-overflow-hidden">
@@ -406,7 +406,7 @@ export const ServiceV1: React.FC<ServiceV1Props> = ({ showPortfolio = true }) =>
                                                         <div className="rt-sub-text rt-text-color-white">Case studies</div>
                                                     </div>
                                                 </div>
-                                                <a href="/project/experience-redesign" className="rt-overflow-hidden w-inline-block">
+                                                <a href="#!" onClick={(e) => e.preventDefault()} className="rt-overflow-hidden w-inline-block">
                                                     <h3 data-w-id="1619b660-a99a-7487-d761-147cc5645d49" style={{ opacity: "0" }} className="rt-text-color-medium-gray rt-gap-off">Experience Redesign</h3>
                                                 </a>
                                                 <div className="rt-home-project-paragraph rt-overflow-hidden">
@@ -456,7 +456,7 @@ export const ServiceV1: React.FC<ServiceV1Props> = ({ showPortfolio = true }) =>
                                                     <div className="rt-home-case-studies-line"></div>
                                                 </div>
                                                 <div data-w-id="1619b660-a99a-7487-d761-147cc5645d7b" style={{ opacity: "0" }} className="rt-home-service-box-button">
-                                                    <a data-wf--rt-button--variant="base" data-w-id="67565007-139a-31de-ca74-436e46a24075" href="/project/experience-redesign" className="rt-button-main-wrap rt-radius-large rt-overflow-hidden w-inline-block">
+                                                    <a data-wf--rt-button--variant="base" data-w-id="67565007-139a-31de-ca74-436e46a24075" href="#!" onClick={(e) => e.preventDefault()} className="rt-button-main-wrap rt-radius-large rt-overflow-hidden w-inline-block">
                                                         <div className="rt-button-text">See how we deliver results</div>
                                                         <div className="rt-button-circle"></div>
                                                     </a>
@@ -488,7 +488,7 @@ export const ServiceV1: React.FC<ServiceV1Props> = ({ showPortfolio = true }) =>
                                                         <div className="rt-sub-text rt-text-color-white">Case studies</div>
                                                     </div>
                                                 </div>
-                                                <a href="/project/real-estate-campaign" className="rt-overflow-hidden w-inline-block">
+                                                <a href="#!" onClick={(e) => e.preventDefault()} className="rt-overflow-hidden w-inline-block">
                                                     <h3 data-w-id="1619b660-a99a-7487-d761-147cc5645d9a" style={{ opacity: "0" }} className="rt-text-color-medium-gray rt-gap-off">Real estate campaign</h3>
                                                 </a>
                                                 <div className="rt-home-project-paragraph rt-overflow-hidden">
@@ -538,13 +538,13 @@ export const ServiceV1: React.FC<ServiceV1Props> = ({ showPortfolio = true }) =>
                                                     <div className="rt-home-case-studies-line"></div>
                                                 </div>
                                                 <div data-w-id="1619b660-a99a-7487-d761-147cc5645dcc" style={{ opacity: "0" }} className="rt-home-service-box-button">
-                                                    <a data-wf--rt-button--variant="base" data-w-id="67565007-139a-31de-ca74-436e46a24075" href="/project/real-estate-campaign" className="rt-button-main-wrap rt-radius-large rt-overflow-hidden w-inline-block">
+                                                    <a data-wf--rt-button--variant="base" data-w-id="67565007-139a-31de-ca74-436e46a24075" href="#!" onClick={(e) => e.preventDefault()} className="rt-button-main-wrap rt-radius-large rt-overflow-hidden w-inline-block">
                                                         <div className="rt-button-text">See how we deliver results</div>
                                                         <div className="rt-button-circle"></div>
                                                     </a>
                                                 </div>
                                             </div>
-                                            <a href="/project/real-estate-campaign" className="rt-home-case-studies-images w-inline-block">
+                                            <a href="#!" onClick={(e) => e.preventDefault()} className="rt-home-case-studies-images w-inline-block">
                                                 <div className="rt-content-grid-box rt-desktop-full-width rt-image-v12">
                                                     <div className="rt-while-scrolling-effect">
                                                         <div data-w-id="1619b660-a99a-7487-d761-147cc5645dd2" className="w-layout-hflex rt-image-animation-trigger rt-desktop-full-width rt-overflow-hidden">

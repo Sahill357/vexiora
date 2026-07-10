@@ -20,11 +20,11 @@ export const AboutTeam: React.FC = () => {
                       <div className="rt-about-team-cards">
                           <div data-w-id="2a45da9e-3c50-be36-abe5-55054e0b928a" style={{ opacity: 0 }} className="w-layout-hflex rt-about-team-card">
                               <div className="w-layout-hflex rt-about-team-author">
-                                  <div className="rt-team-member-profile rt-radius-small rt-overflow-hidden"><img src="/site-assets/6982dda54271a2e45c611d37_team-image-one.webp" loading="lazy" width="130" alt="team-image-one" /></div>
+                                  <div className="rt-team-member-profile rt-radius-small rt-overflow-hidden"><img src="/user_custom_portrait_slim.png" loading="lazy" width="130" alt="Sahil Husen" /></div>
                                   <div>
-                                      <div className="rt-sub-text rt-top-gap-off">Graphic designer</div>
+                                      <div className="rt-sub-text rt-top-gap-off">Software Engineer</div>
                                       <div className="rt-about-team-name">
-                                          <div className="rt-text-style-h4">Guadalupe Goyette</div>
+                                          <div className="rt-text-style-h4">Sahil Husen</div>
                                       </div>
                                   </div>
                               </div>
@@ -33,11 +33,11 @@ export const AboutTeam: React.FC = () => {
                           <div data-w-id="2a45da9e-3c50-be36-abe5-55054e0b9299" style={{ width: "0%" }} className="rt-about-team-line"></div>
                           <div data-w-id="2a45da9e-3c50-be36-abe5-55054e0b929a" style={{ opacity: 0 }} className="w-layout-hflex rt-about-team-card">
                               <div className="w-layout-hflex rt-about-team-author">
-                                  <div className="rt-team-member-profile rt-radius-small rt-overflow-hidden"><img src="/site-assets/6982dda5b09b880c5dd2e3fb_team-image-two.webp" loading="lazy" width="130" alt="team-image-two" /></div>
+                                  <div className="rt-team-member-profile rt-radius-small rt-overflow-hidden"><img src="/file_00000000562471fdb74ea46c8186649b.png" loading="lazy" width="130" alt="Amer Nasir" style={{ filter: 'grayscale(100%)' }} /></div>
                                   <div>
-                                      <div className="rt-sub-text rt-top-gap-off">Web developer</div>
+                                      <div className="rt-sub-text rt-top-gap-off">DevOps Engineer</div>
                                       <div className="rt-about-team-name">
-                                          <div className="rt-text-style-h4">Francis Upton</div>
+                                          <div className="rt-text-style-h4">Amer Nasir</div>
                                       </div>
                                   </div>
                               </div>
@@ -46,7 +46,7 @@ export const AboutTeam: React.FC = () => {
                           <div data-w-id="2a45da9e-3c50-be36-abe5-55054e0b92a9" style={{ width: "0%" }} className="rt-about-team-line"></div>
                           <div data-w-id="2a45da9e-3c50-be36-abe5-55054e0b92aa" style={{ opacity: 0 }} className="w-layout-hflex rt-about-team-card">
                               <div className="w-layout-hflex rt-about-team-author">
-                                  <div className="rt-team-member-profile rt-radius-small rt-overflow-hidden"><img src="/site-assets/6982dda5701ef80cbd193616_team-image-three.webp" loading="lazy" width="130" alt="team-image-three" /></div>
+                                  <div className="rt-team-member-profile rt-radius-small rt-overflow-hidden"><img src="/site-assets/6982dda5701ef80cbd193616_team-image-three.webp" style={{ filter: 'grayscale(100%) contrast(1.5) brightness(1.2)' }} loading="lazy" width="130" alt="Janice Kertzmann" /></div>
                                   <div>
                                       <div className="rt-sub-text rt-top-gap-off">UI/UX Designer</div>
                                       <div className="rt-about-team-name">

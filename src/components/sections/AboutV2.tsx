@@ -27,7 +27,7 @@ export const AboutV2: React.FC = () => {
                             </div>
                             <h3 className="rt-gap-off rt-text-color-soft-gray">strategy, and innovation to deliver exceptional value and sustainable success worldwide.</h3>
                         </div>
-                        <p data-w-id="15c040c3-7d79-6184-f96c-c2e7afdff375" style={{ opacity: "0" }} className="rt-gap-off rt-text-color-soft-gray rt-gap-large">At SHTECHNOLOGIES, we blend creativity, strategic thinking, and modern innovation to deliver exceptional value and measurable results for businesses worldwide. Our approach combines deep industry knowledge with forward-thinking solutions that drive real growth, enhance efficiency, and inspire long-term success.</p>
+                        <p data-w-id="15c040c3-7d79-6184-f96c-c2e7afdff375" style={{ opacity: "0" }} className="rt-gap-off rt-text-color-soft-gray rt-gap-large">At vexiora, we blend creativity, strategic thinking, and modern innovation to deliver exceptional value and measurable results for businesses worldwide. Our approach combines deep industry knowledge with forward-thinking solutions that drive real growth, enhance efficiency, and inspire long-term success.</p>
                         <div data-w-id="8c98e676-4322-56df-4b27-6549eb920672" style={{ opacity: "0" }} className="rt-button-outer-wrapper rt-desktop-full-width">
                             <a data-wf--rt-button--variant="base" data-w-id="67565007-139a-31de-ca74-436e46a24075" href="/about" className="rt-button-main-wrap rt-radius-large rt-overflow-hidden w-inline-block">
                                 <div className="rt-button-text">About our agency</div>

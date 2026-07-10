@@ -10,14 +10,17 @@ export const Navbar: React.FC = () => {
           <div className="rt-menu-overlay"></div>
           <div className="w-layout-hflex rt-navbar-main-wrapper">
               <a href="/" className="rt-nav-link rt-nav-desktop w-inline-block">
-                  <img loading="lazy" src="/logo-light.png" alt="SH Technologies Logo" style={{ height: "45px" }}/>
+                  <div className="logo-metallic-container" style={{ fontSize: "28px" }}>
+                      <span className="logo-metallic-base" style={{ textTransform: 'capitalize' }}>vexiora</span>
+                  </div>
               </a>
               <div className="w-layout-vflex rt-mega-menu rt-overflow-hidden">
                   <div className="rt-overlay-v1"></div>
                   <div className="w-layout-hflex rt-menu-top-wrapper-2">
-                      {/* Removed the separate top logo icon because our generated logo has both icon and text */}
-                      <a href="/" className="rt-middle-logo w-inline-block" style={{ marginTop: '20px' }}>
-                          <img src="/logo-light.png" loading="lazy" alt="SH Technologies Logo" style={{ height: "70px" }}/>
+                      <a href="/" className="rt-mobile-logo w-inline-block">
+                          <div className="logo-metallic-container" style={{ fontSize: "28px" }}>
+                              <span className="logo-metallic-base" style={{ textTransform: 'capitalize' }}>vexiora</span>
+                          </div>
                       </a>
                       <div className="rt-hamburger-menu-wrap">
                           <div data-w-id="e69bf17d-2a29-5065-731b-caa33c886b4e" className="w-layout-vflex rt-hamburger-wrapper">
@@ -31,7 +34,7 @@ export const Navbar: React.FC = () => {
                       </div>
                   </div>
                   <div className="w-layout-hflex rt-menu-top-wrapper">
-                      <div className="rt-nav-text">Quick links </div>
+                      <div className="rt-nav-text">More </div>
                       <div data-w-id="53bacc9e-32fa-095c-b97b-97e0c8565ff4" className="w-layout-vflex rt-plus-wrap">
                           <img width="8" height="8" alt="Black plus" src="/site-assets/695cd91e6a88e84bb27034a5_+.svg" loading="lazy" className="rt-plus-icon" />
                       </div>
@@ -58,7 +61,7 @@ export const Navbar: React.FC = () => {
                               <div className="rt-text-style-h5 rt-nav-text-1">Blog</div>
                               <div className="rt-text-style-h5 rt-nav-text-2">Blog</div>
                           </a>
-                          <a data-w-id="53bacc9e-32fa-095c-b97b-97e0c8566010" href="/portfolio-one" className="rt-menu-link rt-overflow-hidden w-inline-block">
+                          <a data-w-id="53bacc9e-32fa-095c-b97b-97e0c8566010" href="/portfolio" className="rt-menu-link rt-overflow-hidden w-inline-block">
                               <div className="rt-text-style-h5 rt-nav-text-1">Portfolio</div>
                               <div className="rt-text-style-h5 rt-nav-text-2">Portfolio</div>
                           </a>
@@ -118,7 +121,7 @@ export const Navbar: React.FC = () => {
                       <img src="/site-assets/698b892a7ed6cd9381c7fc1a_Ellipse%2047.svg" loading="lazy" alt="" className="rt-gradiant-overlay-v3" />
                       <div className="rt-nav-menu-cta-text rt-text-color-charcoal-black">Tell us what you need and we’ll handle the rest.</div>
                       <div>
-                          <a data-wf--rt-button--variant="button-two" data-w-id="67565007-139a-31de-ca74-436e46a24075" href="https://www.radianttemplates.com/template-vault" target="_blank" className="rt-button-main-wrap w-variant-74064c0b-b8ca-8e67-86cd-5cc14f24a1e0 rt-radius-large rt-overflow-hidden w-inline-block">
+                          <a data-wf--rt-button--variant="button-two" data-w-id="67565007-139a-31de-ca74-436e46a24075" href="/contact" className="rt-button-main-wrap w-variant-74064c0b-b8ca-8e67-86cd-5cc14f24a1e0 rt-radius-large rt-overflow-hidden w-inline-block">
                               <div className="rt-button-text">Get In Touch</div>
                               <div className="rt-button-circle"></div>
                           </a>
@@ -126,8 +129,8 @@ export const Navbar: React.FC = () => {
                   </div>
               </div>
               <div className="w-layout-vflex rt-header-text-right">
-                  <div className="rt-align-right rt-text-color-black">Professional guidance</div>
-                  <div className="rt-align-right">A 15 minutes zero-fee consultation </div>
+                  <div className="rt-align-right rt-text-color-black">Strategic Advisory</div>
+                  <div className="rt-align-right">Complimentary 15-Minute Strategy Session</div>
               </div>
           </div>
       </nav>
@@ -139,14 +142,19 @@ export const Navbar: React.FC = () => {
     <>
     <nav id="navbar" data-wf--rt-navbar-v2--variant="base" className="rt-navbar">
         <div className="rt-menu-overlay"></div>
-        <div className="w-layout-hflex rt-navbar-main-wrapper"><a href="/" aria-current="page" className="rt-nav-link rt-nav-desktop w-inline-block w--current"><img loading="lazy" src="/logo-dark.png" alt="SH Technologies Logo" style={{ height: "45px" }}/></a>
+        <div className="w-layout-hflex rt-navbar-main-wrapper"><a href="/" aria-current="page" className="rt-nav-link rt-nav-desktop w-inline-block w--current">
+            <div className="logo-metallic-container" style={{ fontSize: "28px" }}>
+                <span className="logo-metallic-base" style={{ textTransform: 'capitalize' }}>vexiora</span>
+            </div>
+        </a>
             <div
                 className="w-layout-vflex rt-mega-menu rt-overflow-hidden rt-mega-menu-2">
                 <div className="rt-overlay-v1"></div>
                 <div className="w-layout-hflex rt-menu-top-wrapper-2">
-                    {/* Removed top logo as the new logo has both icon and text */}
-                    <a href="/" aria-current="page" className="rt-middle-logo w-inline-block w--current" style={{ marginTop: '20px' }}>
-                        <img loading="lazy" src="/logo-dark.png" alt="SH Technologies Logo" className="rt-logo" style={{ height: "70px" }}/>
+                    <a href="/" aria-current="page" className="rt-mobile-logo w-inline-block w--current">
+                        <div className="rt-logo logo-metallic-container" style={{ fontSize: "28px" }}>
+                            <span className="logo-metallic-base" style={{ textTransform: 'capitalize' }}>vexiora</span>
+                        </div>
                     </a>
                     <div
                         className="rt-hamburger-menu-wrap">
@@ -161,7 +169,7 @@ export const Navbar: React.FC = () => {
                 </div>
         </div>
         <div className="w-layout-hflex rt-menu-top-wrapper">
-            <div className="rt-nav-text rt-nav-text-2">Quick links </div>
+            <div className="rt-nav-text rt-nav-text-2">More </div>
             <div data-w-id="a08445d8-997b-cc73-c9f7-3c221c66586b" className="w-layout-vflex rt-plus-wrap"><img width="8" height="8" alt="Black plus" src="/site-assets/695cd91e6a88e84bb27034a5_plus.svg" loading="lazy" className="rt-plus-icon rt-plus-icon-invert" /></div>
             <div data-w-id="a08445d8-997b-cc73-c9f7-3c221c66586d"
                 className="w-layout-vflex rt-cross-wrap"><img loading="lazy" src="/site-assets/6989a6e8a26bddc8670d56c5_cross.svg" alt="" className="rt-plus-icon rt-cross-icon" />
@@ -186,7 +194,7 @@ export const Navbar: React.FC = () => {
                     <div className="rt-text-style-h5 rt-nav-text-1">Blog</div>
                     <div className="rt-text-style-h5 rt-nav-text-2">Blog</div>
                 </a>
-                <a data-w-id="a08445d8-997b-cc73-c9f7-3c221c665885" href="/portfolio-one" className="rt-menu-link rt-overflow-hidden w-inline-block">
+                <a data-w-id="a08445d8-997b-cc73-c9f7-3c221c665885" href="/portfolio" className="rt-menu-link rt-overflow-hidden w-inline-block">
                     <div className="rt-text-style-h5 rt-nav-text-1">Portfolio</div>
                     <div className="rt-text-style-h5 rt-nav-text-2">Portfolio</div>
                 </a>
@@ -227,7 +235,7 @@ export const Navbar: React.FC = () => {
         <div className="w-layout-hflex rt-mega-menu-cta rt-overflow-hidden rt-radius-small"><img loading="lazy" src="/site-assets/698b892a7ed6cd9381c7fc1a_Ellipse%2047.svg" alt="" className="rt-gradiant-overlay-v3" />
             <div className="rt-nav-menu-cta-text rt-text-color-charcoal-black">Tell us what you need and we’ll handle the rest.</div>
             <div>
-                <a data-wf--rt-button--variant="button-two" data-w-id="67565007-139a-31de-ca74-436e46a24075" href="https://www.radianttemplates.com/template-vault" target="_blank" className="rt-button-main-wrap w-variant-74064c0b-b8ca-8e67-86cd-5cc14f24a1e0 rt-radius-large rt-overflow-hidden w-inline-block">
+                <a data-wf--rt-button--variant="button-two" data-w-id="67565007-139a-31de-ca74-436e46a24075" href="/contact" className="rt-button-main-wrap w-variant-74064c0b-b8ca-8e67-86cd-5cc14f24a1e0 rt-radius-large rt-overflow-hidden w-inline-block">
                     <div className="rt-button-text">Get In Touch</div>
                     <div className="rt-button-circle"></div>
                 </a>
@@ -235,8 +243,8 @@ export const Navbar: React.FC = () => {
         </div>
         </div>
         <div className="w-layout-vflex rt-header-text-right">
-            <div className="rt-align-right rt-text-color-white">Professional guidance</div>
-            <div className="rt-align-right rt-text-color-soft-gray">A 15 minutes zero-fee consultation </div>
+            <div className="rt-align-right rt-text-color-white">Strategic Advisory</div>
+            <div className="rt-align-right rt-text-color-soft-gray">Complimentary 15-Minute Strategy Session</div>
         </div>
         </div>
     </nav>

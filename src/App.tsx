@@ -39,13 +39,16 @@ const App: React.FC = () => {
   const isAboutPage = pathname.startsWith('/about');
   const isServicePage = pathname.startsWith('/service');
   const isBlogPage = pathname.startsWith('/blog');
-  const isPortfolioPage = pathname.startsWith('/portfolio');
+  const isPortfolioPage = pathname === '/portfolio';
   const isTeamPage = pathname.startsWith('/team');
   const isPricingPage = pathname.startsWith('/pricing');
   const isCareerPage = pathname.startsWith('/career');
   const isContactPage = pathname.startsWith('/contact');
 
   useEffect(() => {
+    // Reset scroll position on route change so animations can trigger correctly
+    window.scrollTo(0, 0);
+
     // Dynamically set page ID attribute for Webflow interactions
     if (isServicePage) {
       document.documentElement.setAttribute('data-wf-page', '692fc59f2a04f820ed67e339');
@@ -83,7 +86,7 @@ const App: React.FC = () => {
     } else if (isCareerPage) {
       pageScript = "/site-assets/js/webflow.159864d7.2f48d122f95bdc1b.js?v=2";
     } else if (isContactPage) {
-      pageScript = "https://cdn.prod.website-files.com/692fc364b45ac56b56fdae93/js/webflow.99d4066a.e385c0813b5912a2.js";
+      pageScript = "/site-assets/js/webflow.99d4066a.e385c0813b5912a2.js?v=2";
     }
 
     const scriptUrls = [
@@ -129,6 +132,11 @@ const App: React.FC = () => {
               const ix2 = Webflow.require('ix2');
               if (ix2) ix2.init();
             }
+            // Trigger a resize and scroll event to force Webflow ix2 to recalculate elements in the viewport
+            setTimeout(() => {
+              window.dispatchEvent(new Event('resize'));
+              window.dispatchEvent(new Event('scroll'));
+            }, 100);
           } catch (e) {
             console.warn("Failed to initialize Webflow:", e);
           }
