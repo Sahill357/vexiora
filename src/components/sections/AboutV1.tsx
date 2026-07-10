@@ -36,7 +36,7 @@ export const AboutV1: React.FC = () => {
             <div data-w-id="541cae5a-fd9b-2b58-a550-4ad76ea8d40f" className="w-layout-vflex rt-about-main-wrap">
                 <div top-box="" className="w-layout-vflex rt-about-inner-wrap rt-desktop-text-center">
                     <div className="rt-overflow-hidden rt-gap-medium">
-                        <div sub-heading="1" data-w-id="f7e5e661-e870-45dd-3115-477aba4bc5ea" style={{ opacity: "0" }} className="w-layout-hflex rt-short-header-main">
+                        <div sub-heading="1" data-w-id="f7e5e661-e870-45dd-3115-477aba4bc5ea" className="w-layout-hflex rt-short-header-main">
                             <div className="w-layout-vflex rt-short-header-plus rt-radius-large rt-backgorund-white">
                                 <div className="rt-minus rt-backgournd-color"></div>
                                 <div className="rt-minus rt-plus rt-backgournd-color"></div>
@@ -44,7 +44,7 @@ export const AboutV1: React.FC = () => {
                             <div className="rt-sub-text rt-text-color-white">Why choose us</div>
                         </div>
                     </div>
-                    <h2 fade-heading="" data-w-id="3b3c110d-5b9d-aeed-4781-53b12efdabd9" style={{ opacity: "0" }} className="rt-gap-off rt-text-color-white">Transforming businesses<br/>through strategic vision,<br/>innovative solutions, and<br/>measurable success with<br/>future-ready consulting<br/>that delivers sustainable<br/>growth, operational<br/>excellence, and lasting<br/>competitive advantage.</h2>
+                    <h2 fade-heading="" data-w-id="3b3c110d-5b9d-aeed-4781-53b12efdabd9" className="rt-gap-off rt-text-color-white">Transforming businesses<br/>through strategic vision,<br/>innovative solutions, and<br/>measurable success with<br/>future-ready consulting<br/>that delivers sustainable<br/>growth, operational<br/>excellence, and lasting<br/>competitive advantage.</h2>
                 </div>
                 <div className="rt-line-wrap rt-tab-display-none">
                     <div className="w-layout-blockcontainer rt-line-main-wrap w-container">
