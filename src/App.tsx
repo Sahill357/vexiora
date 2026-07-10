@@ -130,13 +130,29 @@ const App: React.FC = () => {
             Webflow.ready();
             if (Webflow.require) {
               const ix2 = Webflow.require('ix2');
-              if (ix2) ix2.init();
+              if (ix2) {
+                ix2.destroy();
+                ix2.init();
+              }
+              const ix3 = Webflow.require('ix3');
+              if (ix3) {
+                if (typeof ix3.destroy === 'function') ix3.destroy();
+                if (typeof ix3.ready === 'function') ix3.ready();
+              }
             }
             // Trigger a resize and scroll event to force Webflow ix2 to recalculate elements in the viewport
+            document.documentElement.classList.add('w-mod-ix');
             setTimeout(() => {
               window.dispatchEvent(new Event('resize'));
               window.dispatchEvent(new Event('scroll'));
             }, 100);
+            setTimeout(() => {
+              window.dispatchEvent(new Event('resize'));
+              window.dispatchEvent(new Event('scroll'));
+              if ((window as any).ScrollTrigger) {
+                (window as any).ScrollTrigger.refresh();
+              }
+            }, 1000);
           } catch (e) {
             console.warn("Failed to initialize Webflow:", e);
           }
