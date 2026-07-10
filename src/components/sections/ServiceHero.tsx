@@ -24,7 +24,7 @@ export const ServiceHero: React.FC = () => {
                     </div>
                     <div className="rt-service-hero-paragraph">
                         <div className="rt-overflow-hidden rt-gap-medium">
-                            <p data-w-id="b8d13515-a47c-9dbb-22ea-f13917965854" style={{"opacity":"0"}}>We are a modern creative agency dedicated to helping businesses build stronger brands, smarter strategies, and <span className="rt-text-color-charcoal-black">impactful digital experiences. </span></p>
+                            <p data-w-id="b8d13515-a47c-9dbb-22ea-f13917965854" style={{"opacity":"0"}}>We are a forward-thinking consulting and technology partner helping businesses build stronger brands, smarter strategies, and impactful digital experiences.creative agency dedicated to helping businesses build stronger brands, smarter strategies, and <span className="rt-text-color-charcoal-black">impactful digital experiences. </span></p>
                         </div>
                         <div className="rt-overflow-hidden">
                             <div data-w-id="5db15690-98a0-0b66-32ca-501424a28602" style={{"opacity":"0"}} className="w-layout-hflex rt-home-hero-content-clients rt-home-hero-content-clients-2">
@@ -41,7 +41,7 @@ export const ServiceHero: React.FC = () => {
                                         <div className="w-layout-hflex rt-black-star"><img src="/site-assets/692ff1b032876e40c791bf47_Star 3.svg" loading="lazy" alt="star-icon" className="rt-filter" /></div>
                                         <div className="w-layout-hflex rt-black-star"><img src="/site-assets/692ff1b032876e40c791bf47_Star 3.svg" loading="lazy" alt="star-icon" className="rt-filter" /></div>
                                     </div>
-                                    <div className="rt-text-color-black">500k+ global clients</div>
+                                    <div className="rt-text-color-black">300+ global clients</div>
                                 </div>
                             </div>
                         </div>
@@ -68,33 +68,15 @@ export const ServiceHero: React.FC = () => {
                             <div style={{"WebkitTransform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","MozTransform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","msTransform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","transform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)"}}
                                 className="w-layout-vflex rt-counter-train">
                                 <div className="rt-text-style-h3">0</div>
-                                <div className="rt-text-style-h3">1</div>
+                                <div className="rt-text-style-h3">2</div>
                             </div>
                             <div style={{"WebkitTransform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","MozTransform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","msTransform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","transform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)"}}
                                 className="w-layout-vflex rt-counter-train">
-                                <div className="rt-text-style-h3">2</div>
                                 <div className="rt-text-style-h3">1</div>
+                                <div className="rt-text-style-h3">2</div>
                             </div>
                         </div>
-                        <div className="w-layout-vflex rt-counter-train-wrap">
-                            <div style={{"WebkitTransform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","MozTransform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","msTransform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","transform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)"}}
-                                className="w-layout-vflex rt-counter-train">
-                                <div className="rt-text-style-h3">0</div>
-                                <div className="rt-text-style-h3">1</div>
-                                <div className="rt-text-style-h3">2</div>
-                                <div className="rt-text-style-h3">5</div>
-                                <div className="rt-text-style-h3">6</div>
-                            </div>
-                            <div style={{"WebkitTransform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","MozTransform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","msTransform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","transform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)"}}
-                                className="w-layout-vflex rt-counter-train">
-                                <div className="rt-text-style-h3">7</div>
-                                <div className="rt-text-style-h3">1</div>
-                                <div className="rt-text-style-h3">2</div>
-                                <div className="rt-text-style-h3">3</div>
-                                <div className="rt-text-style-h3">4</div>
-                            </div>
-                        </div>
-                        <div className="rt-text-style-h3">K</div>
+                        <div className="rt-text-style-h3">k</div>
                         <div className="rt-text-style-h3">+</div>
                     </div>
                     <div className="rt-text-color-black">Successful projects completed</div>
@@ -106,29 +88,17 @@ export const ServiceHero: React.FC = () => {
                                 className="w-layout-vflex rt-counter-train">
                                 <div className="rt-text-style-h3">0</div>
                                 <div className="rt-text-style-h3">1</div>
-                            </div>
-                            <div style={{"WebkitTransform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","MozTransform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","msTransform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","transform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)"}}
-                                className="w-layout-vflex rt-counter-train">
-                                <div className="rt-text-style-h3">2</div>
-                                <div className="rt-text-style-h3">1</div>
-                            </div>
-                        </div>
-                        <div className="w-layout-vflex rt-counter-train-wrap">
-                            <div style={{"WebkitTransform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","MozTransform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","msTransform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","transform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)"}}
-                                className="w-layout-vflex rt-counter-train">
-                                <div className="rt-text-style-h3">0</div>
-                                <div className="rt-text-style-h3">1</div>
-                                <div className="rt-text-style-h3">2</div>
-                                <div className="rt-text-style-h3">6</div>
-                                <div className="rt-text-style-h3">7</div>
-                            </div>
-                            <div style={{"WebkitTransform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","MozTransform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","msTransform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","transform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)"}}
-                                className="w-layout-vflex rt-counter-train">
-                                <div className="rt-text-style-h3">8</div>
-                                <div className="rt-text-style-h3">1</div>
                                 <div className="rt-text-style-h3">2</div>
                                 <div className="rt-text-style-h3">3</div>
                                 <div className="rt-text-style-h3">4</div>
+                            </div>
+                            <div style={{"WebkitTransform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","MozTransform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","msTransform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","transform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)"}}
+                                className="w-layout-vflex rt-counter-train">
+                                <div className="rt-text-style-h3">5</div>
+                                <div className="rt-text-style-h3">6</div>
+                                <div className="rt-text-style-h3">7</div>
+                                <div className="rt-text-style-h3">8</div>
+                                <div className="rt-text-style-h3">9</div>
                             </div>
                         </div>
                         <div className="rt-text-style-h3">+</div>
@@ -155,7 +125,7 @@ export const ServiceHero: React.FC = () => {
                                 <div className="rt-text-style-h3">4</div>
                             </div>
                         </div>
-                        <div className="rt-text-style-h3">K</div>
+                        <div className="rt-text-style-h3">k</div>
                         <div className="rt-text-style-h3">+</div>
                     </div>
                     <div className="rt-text-color-black">In client revenue growth</div>
@@ -181,11 +151,11 @@ export const ServiceHero: React.FC = () => {
                                 <div className="rt-text-style-h3">1</div>
                                 <div className="rt-text-style-h3">2</div>
                                 <div className="rt-text-style-h3">7</div>
-                                <div className="rt-text-style-h3">8</div>
+                                <div className="rt-text-style-h3">9</div>
                             </div>
                             <div style={{"WebkitTransform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","MozTransform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","msTransform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","transform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)"}}
                                 className="w-layout-vflex rt-counter-train">
-                                <div className="rt-text-style-h3">8</div>
+                                <div className="rt-text-style-h3">9</div>
                                 <div className="rt-text-style-h3">1</div>
                                 <div className="rt-text-style-h3">2</div>
                                 <div className="rt-text-style-h3">3</div>

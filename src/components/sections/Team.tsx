@@ -51,7 +51,7 @@ export const Team: React.FC<TeamProps> = ({ showFullTeam = false }) => {
             </div>
             <div className="w-layout-hflex rt-home-team-block">
               <div data-w-id="21c4fd62-9bd5-eae2-04e1-4adb2e9777f3" className="rt-team-left-wrapper rt-mobile-text-center">
-                <h4 className="rt-gap-off rt-text-color-slate-gray">A passionate team delivering innovative solutions with precision, creativity and measurable results</h4>
+                <h4 className="rt-gap-off rt-text-color-slate-gray">An elite collective of visionaries architecting transformative digital solutions with unparalleled precision and strategic foresight</h4>
               </div>
               <div className="w-layout-hflex rt-team-right-wrapper rt-mobile-text-center">
                 {featuredMembers.map((m) => (

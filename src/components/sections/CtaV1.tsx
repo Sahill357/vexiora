@@ -17,13 +17,13 @@ export const CtaV1: React.FC = () => {
                     </div>
                     <div className="rt-cta-v1-title rt-desktop-text-center rt-gap-medium">
                         <div className="rt-overflow-hidden">
-                            <h2 text-reveal="1" data-w-id="9433024f-132b-b899-2e83-52bb9d5f08a7" className="rt-gap-off"><span className="rt-text-color-stone-gray">Upgrade your brand</span> today with smarter digital creative services</h2>
+                            <h2 text-reveal="1" data-w-id="9433024f-132b-b899-2e83-52bb9d5f08a7" className="rt-gap-off"><span className="rt-text-color-stone-gray">Elevate your brand</span> to industry dominance with bespoke digital strategies</h2>
                         </div>
                     </div>
                     <div className="w-layout-vflex rt-overflow-hidden rt-desktop-full-width rt-middle-align">
                         <div sub-heading="1" data-w-id="9433024f-132b-b899-2e83-52bb9d5f08ac" className="rt-button-outer-wrapper rt-desktop-full-width">
                             <a data-wf--rt-button--variant="base" data-w-id="67565007-139a-31de-ca74-436e46a24075" href="/contact" className="rt-button-main-wrap rt-radius-large rt-overflow-hidden w-inline-block">
-                                <div className="rt-button-text">Start your project</div>
+                                <div className="rt-button-text">Begin your transformation</div>
                                 <div className="rt-button-circle"></div>
                             </a>
                         </div>

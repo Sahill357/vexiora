@@ -17,7 +17,7 @@ export const CtaV2: React.FC = () => {
                             </div>
                         </div>
                         <div className="rt-overflow-hidden">
-                            <h2 data-w-id="b849fc03-ab61-465b-f070-1d32fd901cf2" className="rt-gap-off rt-text-color-white">Tell us what <span className="rt-text-color-medium-gray">you need and we’ll handle the rest</span></h2>
+                            <h2 data-w-id="b849fc03-ab61-465b-f070-1d32fd901cf2" className="rt-gap-off rt-text-color-white">Outline your vision <span className="rt-text-color-medium-gray">and we’ll architect the execution</span></h2>
                         </div>
                     </div>
                     <div className="rt-cta-v2-right-wrapper rt-landscape-full-width">

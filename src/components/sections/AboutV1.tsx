@@ -44,8 +44,7 @@ export const AboutV1: React.FC = () => {
                             <div className="rt-sub-text rt-text-color-white">Why choose us</div>
                         </div>
                     </div>
-                    <h2 fade-heading="" data-w-id="3b3c110d-5b9d-aeed-4781-53b12efdabd9" style={{ opacity: "0" }} className="rt-gap-off rt-text-color-white">Committed to empowering businesses with strategic insight, innovative solutions, and measurable outcomes through a future-focused consulting approach that drives sustainable growth, operational excellence, and competitive advantage
-                        across evolving digital landscapes.</h2>
+                    <h2 fade-heading="" data-w-id="3b3c110d-5b9d-aeed-4781-53b12efdabd9" style={{ opacity: "0" }} className="rt-gap-off rt-text-color-white">Transforming businesses<br/>through strategic vision,<br/>innovative solutions, and<br/>measurable success with<br/>future-ready consulting<br/>that delivers sustainable<br/>growth, operational<br/>excellence, and lasting<br/>competitive advantage.</h2>
                 </div>
                 <div className="rt-line-wrap rt-tab-display-none">
                     <div className="w-layout-blockcontainer rt-line-main-wrap w-container">

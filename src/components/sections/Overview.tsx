@@ -17,10 +17,10 @@ export const Overview: React.FC = () => {
                             </div>
                         </div>
                         <div className="rt-overflow-hidden">
-                            <h2 data-w-id="f04eb8ab-c9d4-8ac2-621a-ea64d9f304a5" style={{ opacity: "0" }} className="rt-gap-off rt-text-color-charcoal-black rt-gap-large"><span className="rt-text-color-gray">How we transform </span>concepts into successful outcomes</h2>
+                            <h2 data-w-id="f04eb8ab-c9d4-8ac2-621a-ea64d9f304a5" style={{ opacity: "0" }} className="rt-gap-off rt-text-color-charcoal-black rt-gap-large"><span className="rt-text-color-gray">How We Turn </span>Vision Into Results</h2>
                         </div>
                         <div className="rt-overflow-hidden">
-                            <p data-w-id="c7aaa269-5def-0559-748f-204345408412" style={{ opacity: "0" }} className="rt-gap-off rt-overview-v1-short-description">We are a modern creative agency dedicated to helping businesses build stronger brands, smarter strategies and <span className="rt-text-color-charcoal-black">impactful digital experiences.</span> </p>
+                            <p data-w-id="c7aaa269-5def-0559-748f-204345408412" style={{ opacity: "0" }} className="rt-gap-off rt-overview-v1-short-description">We are a forward-thinking consulting and technology partner helping businesses build stronger brands, smarter strategies, and impactful digital experiences.creative agency dedicated to helping businesses build stronger brands, smarter strategies and <span className="rt-text-color-charcoal-black">impactful digital experiences.</span> </p>
                         </div>
                     </div>
                     <div className="rt-overview-v1-card-list">
@@ -32,9 +32,9 @@ export const Overview: React.FC = () => {
                                 </div>
                                 <div className="rt-overview-v1-card-content">
                                     <div className="rt-gap-small">
-                                        <div className="rt-text-style-h5">Discovery and alignment</div>
+                                        <div className="rt-text-style-h5">Strategic Discovery</div>
                                     </div>
-                                    <p className="rt-gap-off rt-overview-v1-card-text">We begin by understanding your goals, audience, and challenges to set a clear strategic direction.</p>
+                                    <p className="rt-gap-off rt-overview-v1-card-text">We immerse ourselves in your brand's unique landscape, aligning on core objectives to lay the groundwork for transformative growth.</p>
                                 </div>
                             </div>
                         </div>
@@ -46,9 +46,9 @@ export const Overview: React.FC = () => {
                                 </div>
                                 <div className="rt-overview-v1-card-content">
                                     <div className="rt-gap-small">
-                                        <div className="rt-text-style-h5">Research and insights</div>
+                                        <div className="rt-text-style-h5">Data-Driven Insights</div>
                                     </div>
-                                    <p className="rt-gap-off rt-overview-v1-card-text">Our team analyzes market trends and user behavior to build a strong foundation for creative decisions.</p>
+                                    <p className="rt-gap-off rt-overview-v1-card-text">Through meticulous market analysis and behavioral mapping, we uncover the actionable intelligence that drives sophisticated creative solutions.</p>
                                 </div>
                             </div>
                         </div>
@@ -60,9 +60,9 @@ export const Overview: React.FC = () => {
                                 </div>
                                 <div className="rt-overview-v1-card-content">
                                     <div className="rt-gap-small">
-                                        <div className="rt-text-style-h5">Creative strategy</div>
+                                        <div className="rt-text-style-h5">Visionary Strategy</div>
                                     </div>
-                                    <p className="rt-gap-off rt-overview-v1-card-text">We develop concepts, strategic frameworks, and design pathways that align with your brand vision.</p>
+                                    <p className="rt-gap-off rt-overview-v1-card-text">We architect cohesive strategic frameworks and compelling conceptual narratives designed to elevate your brand's resonance and positioning.</p>
                                 </div>
                             </div>
                         </div>
@@ -74,9 +74,9 @@ export const Overview: React.FC = () => {
                                 </div>
                                 <div className="rt-overview-v1-card-content">
                                     <div className="rt-gap-small">
-                                        <div className="rt-text-style-h5">Design and development</div>
+                                        <div className="rt-text-style-h5">Precision Execution</div>
                                     </div>
-                                    <p className="rt-gap-off rt-overview-v1-card-text">From visuals to digital builds, we craft high-quality, user-focused solutions that bring the strategy to life.</p>
+                                    <p className="rt-gap-off rt-overview-v1-card-text">Merging world-class design with cutting-edge technology, we craft seamless, high-performance digital experiences that captivate and convert.</p>
                                 </div>
                             </div>
                         </div>
@@ -88,9 +88,9 @@ export const Overview: React.FC = () => {
                                 </div>
                                 <div className="rt-overview-v1-card-content">
                                     <div className="rt-gap-small">
-                                        <div className="rt-text-style-h5">Review and optimization</div>
+                                        <div className="rt-text-style-h5">Continuous Optimization</div>
                                     </div>
-                                    <p className="rt-gap-off rt-overview-v1-card-text">We refine, test, and optimize each deliverable to ensure it performs effectively and meets your expectations.</p>
+                                    <p className="rt-gap-off rt-overview-v1-card-text">Through rigorous testing and iterative enhancement, we fine-tune every touchpoint to guarantee uncompromising quality and sustainable success.</p>
                                 </div>
                             </div>
                         </div>
@@ -114,7 +114,7 @@ export const Overview: React.FC = () => {
                                         <div className="rt-sub-text">Testimonials</div>
                                     </div>
                                 </div>
-                                <h2 data-w-id="5327b706-28a7-6207-64d4-4e51836c72ef" className="rt-gap-off rt-testimonial-title">What our clients say</h2>
+                                <h2 data-w-id="5327b706-28a7-6207-64d4-4e51836c72ef" className="rt-gap-off rt-testimonial-title">Stories Of Impact And Innovation</h2>
                             </div>
                             <div>
                                 <div data-delay="6000" data-animation="cross" className="rt-testimonial-slider w-slider" data-autoplay="true" data-easing="ease" data-hide-arrows="false" data-disable-swipe="true" data-w-id="5327b706-28a7-6207-64d4-4e51836c72f2"
@@ -130,10 +130,10 @@ export const Overview: React.FC = () => {
                                                         <div className="rt-home-testimonial-line rt-mobile-display-none"></div>
                                                         <div className="rt-text-style-h5 rt-text-color-slate-gray">Sarah M., Marketing Director</div>
                                                     </div>
-                                                    <div className="rt-text-style-h4 rt-gap-small">&quot;Working with this team has been a game-changer for our brand. Their strategic approach, attention to detail, and creative execution helped us elevate our digital presence far beyond expectations!&quot;</div>
+                                                    <div className="rt-text-style-h4 rt-gap-small">&quot;Their visionary approach and flawless execution redefined our brand trajectory. The strategic depth they brought to our digital presence was nothing short of transformative.&quot;</div>
                                                     <div
                                                         className="rt-home-testimonial-paragraph">
-                                                        <p className="rt-gap-off">We are a modern creative agency dedicated to helping businesses build stronger brands, smarter strategies, and <span className="rt-text-color-charcoal-black">impactful digital experiences.</span></p>
+                                                        <p className="rt-gap-off">Partnering with a world-class agency ensures your brand not only adapts to the market but leads it. Experience unparalleled growth through bespoke digital strategies and <span className="rt-text-color-charcoal-black">striking creative design.</span></p>
                                                 </div>
                                             </div>
                                         </div>
@@ -148,10 +148,10 @@ export const Overview: React.FC = () => {
                                                     <div className="rt-home-testimonial-line rt-mobile-display-none"></div>
                                                     <div className="rt-text-style-h5 rt-text-color-slate-gray">Jessica L., Brand Marketing Lead</div>
                                                 </div>
-                                                <div className="rt-text-style-h4 rt-gap-small">“Partnering with this team proved to be transformative for our brand. Their clear strategy, sharp attention to detail, and execution helped us strengthen our digital presence beyond expectations!”</div>
+                                                <div className="rt-text-style-h4 rt-gap-small">&quot;A truly exceptional partnership. They seamlessly blended striking design with rigorous strategy, positioning our brand at the absolute forefront of our industry.&quot;</div>
                                                 <div
                                                     className="rt-home-testimonial-paragraph">
-                                                    <p className="rt-gap-off">We are a modern creative agency dedicated to helping businesses build stronger brands, smarter strategies, and <span className="rt-text-color-charcoal-black">impactful digital experiences.</span></p>
+                                                    <p className="rt-gap-off">Elevate your market positioning with tailored, high-performance solutions. We craft cohesive brand narratives that resonate deeply with audiences and drive <span className="rt-text-color-charcoal-black">measurable business outcomes.</span></p>
                                             </div>
                                         </div>
                                     </div>
@@ -166,9 +166,9 @@ export const Overview: React.FC = () => {
                                                 <div className="rt-home-testimonial-line rt-mobile-display-none"></div>
                                                 <div className="rt-text-style-h5 rt-text-color-slate-gray">Robert H., Head of Digital Strategy</div>
                                             </div>
-                                            <div className="rt-text-style-h4 rt-gap-small">“Working alongside this team became a turning for our brand. Their strategic thinking, attention to detail, and creative execution enabled us to elevate our digital presence beyond expectations!”</div>
+                                            <div className="rt-text-style-h4 rt-gap-small">&quot;Their mastery of digital strategy is unmatched. The team's ability to translate complex market challenges into elegant, impactful solutions delivered extraordinary ROI.&quot;</div>
                                             <div className="rt-home-testimonial-paragraph">
-                                                <p className="rt-gap-off">We are a modern creative agency dedicated to helping businesses build stronger brands, smarter strategies, and <span className="rt-text-color-charcoal-black">impactful digital experiences.</span></p>
+                                                <p className="rt-gap-off">Achieve sustainable competitive advantage through intelligent design and robust strategic frameworks. We transform ambitious visions into concrete, <span className="rt-text-color-charcoal-black">market-leading digital realities.</span></p>
                                             </div>
                                         </div>
                                     </div>
@@ -183,10 +183,10 @@ export const Overview: React.FC = () => {
                                                 <div className="rt-home-testimonial-line rt-mobile-display-none"></div>
                                                 <div className="rt-text-style-h5 rt-text-color-slate-gray">Andrew C., Co-Founder &amp; CEO</div>
                                             </div>
-                                            <div className="rt-text-style-h4 rt-gap-small">“Working with this team proved invaluable for our brand. Their thoughtful strategy, strong attention to detail, and creative execution helped us elevate our digital presence beyond expectations!!”</div>
+                                            <div className="rt-text-style-h4 rt-gap-small">&quot;An indispensable extension of our executive team. Their relentless pursuit of excellence and innovative methodologies accelerated our growth far beyond our initial projections.&quot;</div>
                                             <div
                                                 className="rt-home-testimonial-paragraph">
-                                                <p className="rt-gap-off">We are a modern creative agency dedicated to helping businesses build stronger brands, smarter strategies, and <span className="rt-text-color-charcoal-black">impactful digital experiences.</span></p>
+                                                <p className="rt-gap-off">Unlock your brand's full potential with an agency committed to absolute excellence. We combine deep industry insights with cutting-edge execution to create <span className="rt-text-color-charcoal-black">enduring value and impact.</span></p>
                                         </div>
                                     </div>
                                 </div>

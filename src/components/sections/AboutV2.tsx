@@ -23,12 +23,11 @@ export const AboutV2: React.FC = () => {
                         <div data-w-id="63d76a30-f4cd-5699-0b0f-2ec3d22d40e9" style={{ opacity: "0" }} className="w-layout-vflex rt-gap-medium">
                             <div className="w-layout-hflex rt-about-v2-top-wrap">
                                 <div className="rt-home-icon"><img src="/site-assets/698b0a898eb30cb07d7c1e5e_Group%201009004987.svg" loading="lazy" alt="" /></div>
-                                <h3 className="rt-gap-off rt-text-color-soft-gray rt-text-gap">Our company blends creativity,</h3>
+                                <h3 className="rt-gap-off rt-text-color-soft-gray rt-text-gap">Our company combines creativity,</h3>
                             </div>
-                            <h3 className="rt-gap-off rt-text-color-soft-gray">strategy and innovation to deliver impactful exceptional value and long-lasting success for clients worldwide</h3>
+                            <h3 className="rt-gap-off rt-text-color-soft-gray">strategy, and innovation to deliver exceptional value and sustainable success worldwide.</h3>
                         </div>
-                        <p data-w-id="15c040c3-7d79-6184-f96c-c2e7afdff375" style={{ opacity: "0" }} className="rt-gap-off rt-text-color-soft-gray rt-gap-large">We are a modern creative agency dedicated to helping businesses build stronger brands, smarter strategies, and impactful digital experiences. With a focus on innovation, craft, and measurable results, we partner with companies
-                            to unlock their potential and move their vision forward with confidence.</p>
+                        <p data-w-id="15c040c3-7d79-6184-f96c-c2e7afdff375" style={{ opacity: "0" }} className="rt-gap-off rt-text-color-soft-gray rt-gap-large">At SHTECHNOLOGIES, we blend creativity, strategic thinking, and modern innovation to deliver exceptional value and measurable results for businesses worldwide. Our approach combines deep industry knowledge with forward-thinking solutions that drive real growth, enhance efficiency, and inspire long-term success.</p>
                         <div data-w-id="8c98e676-4322-56df-4b27-6549eb920672" style={{ opacity: "0" }} className="rt-button-outer-wrapper rt-desktop-full-width">
                             <a data-wf--rt-button--variant="base" data-w-id="67565007-139a-31de-ca74-436e46a24075" href="/about" className="rt-button-main-wrap rt-radius-large rt-overflow-hidden w-inline-block">
                                 <div className="rt-button-text">About our agency</div>
