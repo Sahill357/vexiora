@@ -5,13 +5,13 @@ export const Hero: React.FC = () => {
     <>
         <section data-w-id="1e4d3aaf-346c-0f29-887e-756c1da970fa" className="rt-hero-v1 rt-overflow-hidden"><img src="/site-assets/698acb4e92c93fb6790d906e_Ellipse%2047.svg" loading="lazy" alt="" className="rt-hero-bg-gradiant-image" /><img src="/site-assets/698acff74dccf5369a73bcc7_Ellipse%2037%20(5).svg"
                 loading="lazy" alt="" className="rt-hero-bg-gradiant-image rt-hero-bg-gradiant-image-2" />
-            <div className="w-layout-vflex rt-hero-v1-main-wrapper"><img src="/site-assets/698ac35a9d42219079eb7299_Home%20hero%20image%20(1).webp" loading="lazy" style={{ WebkitTransform: "translate3d(0, 0, 0) scale3d(2, 2, 1) rotateX(0) rotateY(0) rotateZ(0) skew(-6deg, 0)", MozTransform: "translate3d(0, 0, 0) scale3d(2, 2, 1) rotateX(0) rotateY(0) rotateZ(0) skew(-6deg, 0)", msTransform: "translate3d(0, 0, 0) scale3d(2, 2, 1) rotateX(0) rotateY(0) rotateZ(0) skew(-6deg, 0)", transform: "translate3d(0, 0, 0) scale3d(2, 2, 1) rotateX(0) rotateY(0) rotateZ(0) skew(-6deg, 0)", filter: "blur(0.3125rem)" }}
+            <div className="w-layout-vflex rt-hero-v1-main-wrapper"><img src="/site-assets/698ac35a9d42219079eb7299_Home%20hero%20image%20(1).webp" loading="lazy"
                     sizes="(max-width: 3840px) 100vw, 3840px" alt="home-hero-image" srcSet="/site-assets/698ac35a9d42219079eb7299_Home%20hero%20image%20(1)-p-500.webp 500w, /site-assets/698ac35a9d42219079eb7299_Home%20hero%20image%20(1)-p-800.webp 800w, /site-assets/698ac35a9d42219079eb7299_Home%20hero%20image%20(1)-p-1080.webp 1080w, /site-assets/698ac35a9d42219079eb7299_Home%20hero%20image%20(1)-p-1600.webp 1600w, /site-assets/698ac35a9d42219079eb7299_Home%20hero%20image%20(1)-p-2000.webp 2000w, /site-assets/698ac35a9d42219079eb7299_Home%20hero%20image%20(1)-p-2600.webp 2600w, /site-assets/698ac35a9d42219079eb7299_Home%20hero%20image%20(1)-p-3200.webp 3200w, /site-assets/698ac35a9d42219079eb7299_Home%20hero%20image%20(1).webp 3840w"
                     className="rt-hero-image" />
                 <div className="w-layout-vflex rt-home-hero-text-wrap">
                     <div aria-hidden="true" {...{ desc: "1" }} className="rt-text-style-h3 rt-text-color-white rt-align-right rt-responsive-text-align-left">Bold strategies that
 </div>
-                    <h1 big-text-reveal="1" data-w-id="d43c72c0-4aba-777c-19e8-07d8eb3f5abe" className="rt-gap-off rt-text-color-white rt-text-transform">Create lasting value</h1>
+                    <h1 big-text-reveal="1" data-w-id="d43c72c0-4aba-777c-19e8-07d8eb3f5abe" className="rt-gap-off rt-text-color-white rt-text-transform desktop-nowrap">Create lasting value</h1>
                     <div className="w-layout-hflex rt-home-hero-tags rt-desktop-full-width rt-tab-display-none">
                         <div data-w-id="cf6bcc4d-b6a3-b4c6-2f2a-c0f40a80b46b" style={{ opacity: "0" }} className="rt-sub-text rt-text-color-medium-gray">01 - Branding</div>
                         <div data-w-id="4276239b-5ad8-e9dc-9b7d-eac66658ff5b" style={{ opacity: "0" }} className="rt-sub-text rt-text-color-medium-gray">02 - Design</div>
