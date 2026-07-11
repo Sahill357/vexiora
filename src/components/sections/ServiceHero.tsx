@@ -1,9 +1,85 @@
-import React from 'react';
+import React, { useEffect, useRef } from 'react';
 
 export const ServiceHero: React.FC = () => {
+  const containerRef = useRef<HTMLElement>(null);
+  
+  // Refs for numbers
+  const num1Ref = useRef<HTMLDivElement>(null);
+  const num2Ref = useRef<HTMLDivElement>(null);
+  const num3Ref = useRef<HTMLDivElement>(null);
+  const num4Ref = useRef<HTMLDivElement>(null);
+
+  useEffect(() => {
+    if (!containerRef.current) return;
+    
+    let ctx: any;
+    let timer: number;
+    
+    const initAnimation = () => {
+      const gsap = (window as any).gsap;
+      if (!gsap || !(window as any).ScrollTrigger) {
+        timer = window.setTimeout(initAnimation, 50);
+        return;
+      }
+      
+      ctx = gsap.context(() => {
+        // Fade in columns
+        gsap.fromTo('.rt-counter-col-service',
+          { opacity: 0, y: 30 },
+          { 
+            opacity: 1, 
+            y: 0, 
+            duration: 0.8, 
+            stagger: 0.1, 
+            ease: 'power3.out',
+            scrollTrigger: {
+              trigger: containerRef.current,
+              start: 'top 85%'
+            }
+          }
+        );
+
+        // Animate numbers
+        const targets = [
+          { ref: num1Ref, val: 27 },
+          { ref: num2Ref, val: 28 },
+          { ref: num3Ref, val: 9 },
+          { ref: num4Ref, val: 98 }
+        ];
+
+        targets.forEach((target: any, index: number) => {
+          if (!target.ref.current) return;
+          const obj = { val: 0 };
+          gsap.to(obj, {
+            val: target.val,
+            duration: 1.5,
+            delay: index * 0.1,
+            ease: 'power3.out',
+            onUpdate: () => {
+              if (target.ref.current) {
+                target.ref.current.innerText = Math.floor(obj.val).toString();
+              }
+            },
+            scrollTrigger: {
+              trigger: containerRef.current,
+              start: 'top 85%'
+            }
+          });
+        });
+      }, containerRef);
+    };
+    
+    initAnimation();
+
+    return () => {
+      window.clearTimeout(timer);
+      if (ctx) ctx.revert();
+    };
+  }, []);
+
   return (
     <>
-    <section data-w-id="0f1a4705-6672-a474-4b5c-5e6225639f60" className="rt-service-hero">
+    <section ref={containerRef} data-w-id="0f1a4705-6672-a474-4b5c-5e6225639f60" className="rt-service-hero">
         <div className="w-layout-blockcontainer rt-container-large w-container">
             <div className="w-layout-vflex rt-service-hero-wrapper rt-gap-large rt-mobile-text-center">
                 <div className="rt-overflow-hidden">
@@ -62,105 +138,39 @@ export const ServiceHero: React.FC = () => {
                 </div>
             </div>
             <div className="w-layout-grid rt-counter-grid-wrapper rt-desktop-text-center">
-                <div data-w-id="4379cf31-c136-6b8f-0b84-65a2fd047203" style={{"opacity":"0"}} className="w-layout-vflex rt-counter-col-1">
-                    <div data-w-id="4379cf31-c136-6b8f-0b84-65a2fd047204" className="w-layout-hflex rt-counter-box-v1 rt-overflow-hidden">
+                <div className="w-layout-vflex rt-counter-col-1 rt-counter-col-service">
+                    <div className="w-layout-hflex rt-counter-box-v1 rt-overflow-hidden">
                         <div className="w-layout-vflex rt-counter-train-wrap">
-                            <div style={{"WebkitTransform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","MozTransform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","msTransform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","transform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)"}}
-                                className="w-layout-vflex rt-counter-train">
-                                <div className="rt-text-style-h3">0</div>
-                                <div className="rt-text-style-h3">2</div>
-                            </div>
-                            <div style={{"WebkitTransform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","MozTransform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","msTransform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","transform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)"}}
-                                className="w-layout-vflex rt-counter-train">
-                                <div className="rt-text-style-h3">1</div>
-                                <div className="rt-text-style-h3">2</div>
-                            </div>
+                            <div className="rt-text-style-h3" ref={num1Ref}>0</div>
                         </div>
-                        <div className="rt-text-style-h3">k</div>
+                        <div className="rt-text-style-h3">K</div>
                         <div className="rt-text-style-h3">+</div>
                     </div>
                     <div className="rt-text-color-black">Successful projects completed</div>
                 </div>
-                <div data-w-id="4379cf31-c136-6b8f-0b84-65a2fd04722d" style={{"opacity":"0"}} className="w-layout-vflex rt-counter-col-1">
-                    <div data-w-id="4379cf31-c136-6b8f-0b84-65a2fd04722e" className="w-layout-hflex rt-counter-box-v1 rt-overflow-hidden">
+                <div className="w-layout-vflex rt-counter-col-1 rt-counter-col-service">
+                    <div className="w-layout-hflex rt-counter-box-v1 rt-overflow-hidden">
                         <div className="w-layout-vflex rt-counter-train-wrap">
-                            <div style={{"WebkitTransform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","MozTransform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","msTransform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","transform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)"}}
-                                className="w-layout-vflex rt-counter-train">
-                                <div className="rt-text-style-h3">0</div>
-                                <div className="rt-text-style-h3">1</div>
-                                <div className="rt-text-style-h3">2</div>
-                                <div className="rt-text-style-h3">3</div>
-                                <div className="rt-text-style-h3">4</div>
-                            </div>
-                            <div style={{"WebkitTransform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","MozTransform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","msTransform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","transform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)"}}
-                                className="w-layout-vflex rt-counter-train">
-                                <div className="rt-text-style-h3">5</div>
-                                <div className="rt-text-style-h3">6</div>
-                                <div className="rt-text-style-h3">7</div>
-                                <div className="rt-text-style-h3">8</div>
-                                <div className="rt-text-style-h3">9</div>
-                            </div>
+                            <div className="rt-text-style-h3" ref={num2Ref}>0</div>
                         </div>
                         <div className="rt-text-style-h3">+</div>
                     </div>
                     <div className="rt-text-color-black">Years of experience in creative industry</div>
                 </div>
-                <div data-w-id="4379cf31-c136-6b8f-0b84-65a2fd047255" style={{"opacity":"0"}} className="w-layout-vflex rt-counter-col-1">
-                    <div data-w-id="4379cf31-c136-6b8f-0b84-65a2fd047256" className="w-layout-hflex rt-counter-box-v1 rt-overflow-hidden">
+                <div className="w-layout-vflex rt-counter-col-1 rt-counter-col-service">
+                    <div className="w-layout-hflex rt-counter-box-v1 rt-overflow-hidden">
                         <div className="w-layout-vflex rt-counter-train-wrap">
-                            <div style={{"WebkitTransform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","MozTransform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","msTransform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","transform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)"}}
-                                className="w-layout-vflex rt-counter-train">
-                                <div className="rt-text-style-h3">0</div>
-                                <div className="rt-text-style-h3">1</div>
-                                <div className="rt-text-style-h3">2</div>
-                                <div className="rt-text-style-h3">7</div>
-                                <div className="rt-text-style-h3">8</div>
-                            </div>
-                            <div style={{"WebkitTransform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","MozTransform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","msTransform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","transform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)"}}
-                                className="w-layout-vflex rt-counter-train">
-                                <div className="rt-text-style-h3">9</div>
-                                <div className="rt-text-style-h3">1</div>
-                                <div className="rt-text-style-h3">2</div>
-                                <div className="rt-text-style-h3">3</div>
-                                <div className="rt-text-style-h3">4</div>
-                            </div>
+                            <div className="rt-text-style-h3" ref={num3Ref}>0</div>
                         </div>
-                        <div className="rt-text-style-h3">k</div>
+                        <div className="rt-text-style-h3">K</div>
                         <div className="rt-text-style-h3">+</div>
                     </div>
                     <div className="rt-text-color-black">In client revenue growth</div>
                 </div>
-                <div data-w-id="4379cf31-c136-6b8f-0b84-65a2fd047274" style={{"opacity":"0"}} className="w-layout-vflex rt-counter-col-1">
-                    <div data-w-id="4379cf31-c136-6b8f-0b84-65a2fd047275" className="w-layout-hflex rt-counter-box-v1 rt-overflow-hidden">
+                <div className="w-layout-vflex rt-counter-col-1 rt-counter-col-service">
+                    <div className="w-layout-hflex rt-counter-box-v1 rt-overflow-hidden">
                         <div className="w-layout-vflex rt-counter-train-wrap">
-                            <div style={{"WebkitTransform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","MozTransform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","msTransform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","transform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)"}}
-                                className="w-layout-vflex rt-counter-train">
-                                <div className="rt-text-style-h3">0</div>
-                                <div className="rt-text-style-h3">1</div>
-                            </div>
-                            <div style={{"WebkitTransform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","MozTransform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","msTransform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","transform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)"}}
-                                className="w-layout-vflex rt-counter-train">
-                                <div className="rt-text-style-h3">9</div>
-                                <div className="rt-text-style-h3">1</div>
-                            </div>
-                        </div>
-                        <div className="w-layout-vflex rt-counter-train-wrap">
-                            <div style={{"WebkitTransform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","MozTransform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","msTransform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","transform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)"}}
-                                className="w-layout-vflex rt-counter-train">
-                                <div className="rt-text-style-h3">0</div>
-                                <div className="rt-text-style-h3">1</div>
-                                <div className="rt-text-style-h3">2</div>
-                                <div className="rt-text-style-h3">7</div>
-                                <div className="rt-text-style-h3">9</div>
-                            </div>
-                            <div style={{"WebkitTransform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","MozTransform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","msTransform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)","transform":"translate3d(0, 0%, 0) scale3d(1, 1, 1) rotateX(0) rotateY(0) rotateZ(0) skew(0, 0)"}}
-                                className="w-layout-vflex rt-counter-train">
-                                <div className="rt-text-style-h3">9</div>
-                                <div className="rt-text-style-h3">1</div>
-                                <div className="rt-text-style-h3">2</div>
-                                <div className="rt-text-style-h3">3</div>
-                                <div className="rt-text-style-h3">4</div>
-                            </div>
+                            <div className="rt-text-style-h3" ref={num4Ref}>0</div>
                         </div>
                         <div className="rt-text-style-h3">%</div>
                     </div>

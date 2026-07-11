@@ -1,5 +1,11 @@
 import React from 'react';
 
+const featuredMembers = [
+  { role: 'Software Engineer', name: 'Sahil Husen', boxClass: 'rt-first-wrapper', imgClass: 'rt-image-v2', imgUrl: '/user_custom_portrait_slim.png', customStyle: {}, wId: 'about-341d92c2', triggerId: 'about-a0bcc495', parallaxId: 'about-a0bcc495-2', hoverLineId: 'about-67d5ea7f' },
+  { role: 'DevOps Engineer', name: 'Amer Nasir', boxClass: 'rt-middle-wrapper', imgClass: 'rt-image-v3', imgUrl: '/file_00000000562471fdb74ea46c8186649b.png', customStyle: { filter: 'grayscale(100%)' }, wId: 'about-b40f4f9c', triggerId: 'about-b40f4f9c-2', parallaxId: 'about-b40f4f9c-3', hoverLineId: 'about-b40f4f9c-4' },
+  { role: 'UI/UX Designer', name: 'Janice Kertzmann', boxClass: 'rt-last-wrapper', imgClass: 'rt-image-v4', imgUrl: '/site-assets/6982dda5701ef80cbd193616_team-image-three.webp', customStyle: { filter: 'grayscale(100%) contrast(1.5) brightness(1.2)' }, wId: 'about-ef452234', triggerId: 'about-ef452234-2', parallaxId: 'about-ef452234-3', hoverLineId: 'about-ef452234-4' },
+];
+
 export const AboutTeam: React.FC = () => {
   return (
     <>
@@ -17,46 +23,29 @@ export const AboutTeam: React.FC = () => {
                           </div>
                       </div>
                       <div data-w-id="2a45da9e-3c50-be36-abe5-55054e0b9285" style={{ opacity: 0 }} className="rt-text-style-h3">A passionate team of digital experts dedicated to building <span className="rt-text-color-slate-gray">innovative solutions that accelerate business growth</span></div>
-                      <div className="rt-about-team-cards">
-                          <div data-w-id="2a45da9e-3c50-be36-abe5-55054e0b928a" style={{ opacity: 0 }} className="w-layout-hflex rt-about-team-card">
-                              <div className="w-layout-hflex rt-about-team-author">
-                                  <div className="rt-team-member-profile rt-radius-small rt-overflow-hidden"><img src="/user_custom_portrait_slim.png" loading="lazy" width="130" alt="Sahil Husen" /></div>
-                                  <div>
-                                      <div className="rt-sub-text rt-top-gap-off">Software Engineer</div>
-                                      <div className="rt-about-team-name">
-                                          <div className="rt-text-style-h4">Sahil Husen</div>
-                                      </div>
+                      
+                      <div className="w-layout-hflex rt-team-right-wrapper rt-mobile-text-center" style={{ marginTop: '40px' }}>
+                        {featuredMembers.map((m) => (
+                          <div key={m.wId} data-w-id={m.wId} className={`w-layout-vflex rt-team-member-box ${m.boxClass}`}>
+                            <div className={`rt-content-grid-box rt-desktop-full-width ${m.imgClass}`}>
+                              <div className="rt-while-scrolling-effect">
+                                <div data-w-id={m.triggerId} className="w-layout-hflex rt-image-animation-trigger rt-desktop-full-width rt-overflow-hidden">
+                                  <div data-w-id={m.parallaxId} className="w-layout-vflex rt-parallax-animation">
+                                    <div style={{ display: 'none' }} className="rt-animation-color-bg"></div>
+                                    <div className={`rt-cover-image rt-parallax ${m.imgClass}`} style={m.imgUrl ? { backgroundImage: `url('${m.imgUrl}')`, backgroundSize: 'cover', backgroundPosition: 'center', backgroundRepeat: 'no-repeat', ...m.customStyle } : { ...m.customStyle }}></div>
                                   </div>
+                                </div>
                               </div>
-                              <div className="w-layout-vflex rt-about-team-link"><a href="tel:8881234567" className="rt-text-color-slate-gray rt-link-hover-1">(888)123 4567</a><a href="mailto:info@example.com" className="rt-text-color-slate-gray rt-link-hover-2">info@example.com</a></div>
-                          </div>
-                          <div data-w-id="2a45da9e-3c50-be36-abe5-55054e0b9299" style={{ width: "0%" }} className="rt-about-team-line"></div>
-                          <div data-w-id="2a45da9e-3c50-be36-abe5-55054e0b929a" style={{ opacity: 0 }} className="w-layout-hflex rt-about-team-card">
-                              <div className="w-layout-hflex rt-about-team-author">
-                                  <div className="rt-team-member-profile rt-radius-small rt-overflow-hidden"><img src="/file_00000000562471fdb74ea46c8186649b.png" loading="lazy" width="130" alt="Amer Nasir" style={{ filter: 'grayscale(100%)' }} /></div>
-                                  <div>
-                                      <div className="rt-sub-text rt-top-gap-off">DevOps Engineer</div>
-                                      <div className="rt-about-team-name">
-                                          <div className="rt-text-style-h4">Amer Nasir</div>
-                                      </div>
-                                  </div>
+                            </div>
+                            <div className="w-layout-vflex rt-team-member-information">
+                              <div className="rt-sub-text">{m.role}</div>
+                              <div className="rt-text-style-h4">{m.name}</div>
+                              <div data-w-id={m.hoverLineId} className="w-layout-vflex rt-team-wrapper-hover-line rt-overflow-hidden">
+                                <div className="rt-faq-main-category-line rt-bottom-border"></div>
                               </div>
-                              <div className="w-layout-vflex rt-about-team-link"><a href="tel:8881234567" className="rt-text-color-slate-gray rt-link-hover-1">(888)123 4567</a><a href="mailto:info@example.com" className="rt-text-color-slate-gray rt-link-hover-2">info@example.com</a></div>
+                            </div>
                           </div>
-                          <div data-w-id="2a45da9e-3c50-be36-abe5-55054e0b92a9" style={{ width: "0%" }} className="rt-about-team-line"></div>
-                          <div data-w-id="2a45da9e-3c50-be36-abe5-55054e0b92aa" style={{ opacity: 0 }} className="w-layout-hflex rt-about-team-card">
-                              <div className="w-layout-hflex rt-about-team-author">
-                                  <div className="rt-team-member-profile rt-radius-small rt-overflow-hidden"><img src="/site-assets/6982dda5701ef80cbd193616_team-image-three.webp" style={{ filter: 'grayscale(100%) contrast(1.5) brightness(1.2)' }} loading="lazy" width="130" alt="Janice Kertzmann" /></div>
-                                  <div>
-                                      <div className="rt-sub-text rt-top-gap-off">UI/UX Designer</div>
-                                      <div className="rt-about-team-name">
-                                          <div className="rt-text-style-h4">Janice Kertzmann</div>
-                                      </div>
-                                  </div>
-                              </div>
-                              <div className="w-layout-vflex rt-about-team-link"><a href="tel:8881234567" className="rt-text-color-slate-gray rt-link-hover-1">(888)123 4567</a><a href="mailto:info@example.com" className="rt-text-color-slate-gray rt-link-hover-2">info@example.com</a></div>
-                          </div>
-                          <div data-w-id="2a45da9e-3c50-be36-abe5-55054e0b92b9" style={{ width: "0%" }} className="rt-about-team-line rt-margin-off"></div>
+                        ))}
                       </div>
                   </div>
                   <div data-w-id="2a45da9e-3c50-be36-abe5-55054e0b92ea" className="rt-about-right-wrap rt-tab-full-width">

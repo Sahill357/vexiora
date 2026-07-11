@@ -10,7 +10,7 @@ export const ServiceSupport: React.FC = () => {
                     <div className="rt-service-support-text-main">
                         <div className="rt-service-support-text-block">
                             <div className="rt-overflow-hidden rt-gap-medium">
-                                <div sub-heading="1" data-w-id="d4ac6c3e-039f-508d-58db-3566d0087a35" style={{"opacity":"0"}} className="w-layout-hflex rt-short-header-main">
+                                <div sub-heading="1" className="w-layout-hflex rt-short-header-main">
                                     <div className="w-layout-vflex rt-short-header-plus rt-radius-large rt-backgorund-white">
                                         <div className="rt-minus rt-backgournd-color"></div>
                                         <div className="rt-minus rt-plus rt-backgournd-color"></div>
@@ -18,7 +18,7 @@ export const ServiceSupport: React.FC = () => {
                                     <div className="rt-sub-text rt-text-color-white">What we do</div>
                                 </div>
                             </div>
-                            <div data-w-id="5bf54220-24f1-fa18-faee-c5646f436163" style={{"opacity":"0"}} className="rt-service-support-text-big is-margin">
+                            <div className="rt-service-support-text-big is-margin">
                                 <div className="rt-big-text-v2 rt-text-color-white">Support.</div>
                                 <div className="rt-text-style-h5 rt-text-color-gray">(5)</div>
                             </div>

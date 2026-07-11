@@ -200,7 +200,7 @@ const App: React.FC = () => {
         ) : isAboutPage ? (
           <>
             <AboutHero />
-            <Counter />
+            <Counter hideBottomLine={true} />
             <AboutAwards />
             <AboutClients />
             <AboutTeam />
