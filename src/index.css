@@ -42,15 +42,9 @@ body,
 
 @media (max-width: 991px) { 
   .rt-hero-image, .rt-cover-image { 
-    opacity: 1 !important; 
-    visibility: visible !important; 
-    transform: none !important; 
     display: block !important;
     object-fit: cover !important;
   } 
-  .rt-animation-color-bg { 
-    display: none !important; 
-  }
   .rt-marque {
     display: flex !important;
     flex-wrap: nowrap !important;
@@ -63,10 +57,6 @@ body,
     flex-shrink: 0 !important;
     animation: scroll-marquee 15s linear infinite !important;
   } 
-  .rt-counter-col-1 {
-    opacity: 1 !important;
-    transform: none !important;
-  }
 }
 
 @keyframes scroll-marquee {
@@ -83,3 +73,34 @@ body,
   height: 130px;
   object-fit: cover;
 }
+
+
+/* Override Webflow hiding elements in the Support section */
+@media screen and (max-width: 991px) {
+  .rt-support-responsive {
+    display: flex !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+  }
+  .rt-support-responsive * {
+    opacity: 1 !important;
+    visibility: visible !important;
+  }
+}
+
+
+@media screen and (min-width: 992px) {
+  .rt-support-main, .rt-service-support-wrapper {
+    display: block !important;
+    opacity: 1 !important;
+    visibility: visible !important;
+  }
+  .rt-service-support-wrapper * {
+    opacity: 1 !important;
+    visibility: visible !important;
+  }
+}
+
+.rt-service-support-content, .rt-service-support-content * { opacity: 1 !important; visibility: visible !important; }
+.rt-support-responsive { display: flex !important; }
+
